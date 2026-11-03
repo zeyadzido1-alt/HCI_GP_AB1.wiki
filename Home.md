@@ -10,11 +10,9 @@ Project Brief: To be confirmed
 Final Submission: 18 December 2026
 
 
-/////////////////////////////////
 **Project Overview:**
-This project involves researching a human-computer interaction problem, designing and implementing an interactive prototype, evaluating it with users, and reporting the findings.
+This project involves researching a human-computer interaction problem, designing and implementing an interactive prototype, evaluating it with users, and reporting the findings. The project will follow the structure and requirements outlined in the HCI Group Project — Structure and Framework document.
 
-//////////////////////////////////
 
 **Wiki Navigation**
 The following pages will document our work throughout the project:
@@ -28,7 +26,6 @@ The following pages will document our work throughout the project:
 7) [[Meeting Notes and Decisions]]
 
 
-///////////////////////////////////
 **Important Deadlines: **
 Milestone | Date
 Project selection and initial plan | Week starting 26 October
@@ -37,7 +34,6 @@ Presentation 3 | 1 December 2026
 Final Presentation | 15 December 2026
 Final Code and Report Submission | 18 December 2026
 
-/////////////////////////////////////
 **Project Documentation**
 
 This wiki will be updated throughout the project to record weekly progress, individual contributions, design decisions, research findings, implementation progress, and evaluation results.
