@@ -1,4 +1,7 @@
-Roles : 
+Roles 
+
+***
+
 Project manager: plan, meetings, deadlines. 
 Research lead: literature, existing products. 
 **Victor Varga - Design lead:** sketches, interface, design principles.
