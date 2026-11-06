@@ -1,6 +1,6 @@
 HCI Group Project — LZSCC.241
 
-**Welcome to our Human-Computer Interaction group project wiki.**
+** Welcome to our Human-Computer Interaction group project wiki.**
 
 University: Lancaster University Leipzig
 Module: LZSCC.241 — Human-Computer Interaction
@@ -14,7 +14,7 @@ Final Submission: 18 December 2026
 This project involves researching a human-computer interaction problem, designing and implementing an interactive prototype, evaluating it with users, and reporting the findings. The project will follow the structure and requirements outlined in the HCI Group Project — Structure and Framework document.
 
 
-**Wiki Navigation**
+## Wiki Navigation**
 The following pages will document our work throughout the project:
 
 1) [[Project Plan]]
@@ -24,19 +24,6 @@ The following pages will document our work throughout the project:
 5) [[Design and Prototyping]]
 6) [[User Evaluation]]
 7) [[Meeting Notes and Decisions]]
-
-
-**Important Deadlines: **
-Milestone | Date
-Project selection and initial plan | Week starting 26 October
-Presentation 2 | 17 November 2026
-Presentation 3 | 1 December 2026
-Final Presentation | 15 December 2026
-Final Code and Report Submission | 18 December 2026
-
-**Project Documentation**
-
-This wiki will be updated throughout the project to record weekly progress, individual contributions, design decisions, research findings, implementation progress, and evaluation results.
 
 ## Research Question
 
@@ -53,4 +40,19 @@ How effectively can a smart-home system use severity-based alerts to help carers
 | Patrick | Evaluation Lead |
 
 All members contribute to research, design, implementation, evaluation and documentation as needed.
+
+
+## Important Deadlines: **
+Milestone | Date
+Project selection and initial plan | Week starting 26 October
+Presentation 2 | 17 November 2026
+Presentation 3 | 1 December 2026
+Final Presentation | 15 December 2026
+Final Code and Report Submission | 18 December 2026
+
+## Project Documentation**
+
+This wiki will be updated throughout the project to record weekly progress, individual contributions, design decisions, research findings, implementation progress, and evaluation results.
+
+
 
