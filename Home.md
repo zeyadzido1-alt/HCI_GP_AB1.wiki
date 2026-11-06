@@ -38,3 +38,19 @@ Final Code and Report Submission | 18 December 2026
 
 This wiki will be updated throughout the project to record weekly progress, individual contributions, design decisions, research findings, implementation progress, and evaluation results.
 
+## Research Question
+
+How effectively can a smart-home system use severity-based alerts to help carers identify and respond to risks involving older adults living alone, while maintaining trust and minimizing intrusiveness?
+
+## Team Roles
+
+| Member | Role |
+|---|---|
+| Zeyad | Project Manager; Documentation Co-Lead |
+| Yousef | Research Lead; Documentation Co-Lead |
+| Victor | Design Lead; Implementation Co-Lead |
+| Maria | Implementation Co-Lead |
+| Patrick | Evaluation Lead |
+
+All members contribute to research, design, implementation, evaluation and documentation as needed.
+
