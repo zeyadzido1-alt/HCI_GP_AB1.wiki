@@ -1,4 +1,4 @@
-## HCI Group Project — LZSCC.241
+## HCI Group Project (Quiet Care) — LZSCC.241
 
 **Welcome to our Human-Computer Interaction group project wiki.**
 
