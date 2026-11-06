@@ -1,6 +1,6 @@
-HCI Group Project — LZSCC.241
+## HCI Group Project — LZSCC.241
 
-** Welcome to our Human-Computer Interaction group project wiki.**
+**Welcome to our Human-Computer Interaction group project wiki.**
 
 University: Lancaster University Leipzig
 Module: LZSCC.241 — Human-Computer Interaction
@@ -10,7 +10,7 @@ Project Brief: Smart home for older adults
 Final Submission: 18 December 2026
 
 
-**Project Overview:**
+## Project Overview:**
 This project involves researching a human-computer interaction problem, designing and implementing an interactive prototype, evaluating it with users, and reporting the findings. The project will follow the structure and requirements outlined in the HCI Group Project — Structure and Framework document.
 
 
