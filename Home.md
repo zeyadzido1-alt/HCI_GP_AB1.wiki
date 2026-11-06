@@ -5,8 +5,8 @@ HCI Group Project — LZSCC.241
 University: Lancaster University Leipzig
 Module: LZSCC.241 — Human-Computer Interaction
 Repository: HCI_GP_AB1
-Project Title: To be confirmed
-Project Brief: To be confirmed
+Project Title: "Quiet care: a subtle smart home for older adults living alone"
+Project Brief: Smart home for older adults
 Final Submission: 18 December 2026
 
 
