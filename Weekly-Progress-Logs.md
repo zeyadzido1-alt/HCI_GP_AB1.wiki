@@ -19,10 +19,10 @@ This page records our group's weekly progress, individual contributions, decisio
 | Member | Contribution |
 |---|---|
 | Zeyad | Coordinated project planning, documented the concept and organized the GitHub Wiki. |
-| Yousef | Research lead assigned; literature review and user research pending. |
-| Victor | Design lead assigned; interface sketches pending. |
-| Maria | Implementation lead assigned; prototype development pending. |
-| Patrick | Evaluation lead assigned; study design pending. |
+| Yousef | Research lead assigned; literature review and user research about if this has been done before and if so how (pending)|
+| Victor | Design lead assigned; interface sketches and checking design techniques and choices that make the protoype look better (pending)|
+| Maria | Implementation lead assigned; prototype development and any improvements to the prtotype that can be made pending  |
+| Patrick | Evaluation lead assigned; study design and evaluation processes with this sort of situation pending |
 
 ### Key Decisions
 - The application will run in a web browser.
@@ -38,6 +38,7 @@ This page records our group's weekly progress, individual contributions, decisio
 - Define severity levels and appropriate responses.
 - Decide how to compare notification styles in the evaluation.
 - Confirm the final project name and lecturer approval for the modified scope.
+- Finalize which perspective we want the app and simulation to have (who is the app made for (eg caregiver, family member, the elderly themselves)
 
 ### Next Steps
 - Research existing smart-home monitoring systems.
