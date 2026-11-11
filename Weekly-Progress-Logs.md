@@ -51,17 +51,57 @@ This page records our group's weekly progress, individual contributions, decisio
 
 ## Week of 9 November 2026
 
-### Work Completed
-_To be updated._
+### Weekly Objective
+Prepare a working prototype of the animated smart-home simulation for the workshop to present it on 16 November 2026.
+
+### Progress and Lecturer Feedback
+- Presented the modified Project #5 concept to the lecturer and received positive feedback.
+- Agreed to prioritize the animated home simulation for the first prototype.
+- Deferred the monitoring application's one-third-screen dashboard to a later development stage.
+- The simulation will remain focused on the older adult's daily routine and possible household incidents.
+(This is for now (the present time of week is the 9th of Nov), and we will see what we can add when we finish initial implementation.
 
 ### Individual Contributions
-_To be updated._
+
+Each member should fill in their own row before the next workshop. Include completed work, links to GitHub commits or files where possible, and any blockers.
+
+| Member | Work Completed This Week | Evidence / GitHub Links | Problems / Blockers | Next Task |
+|---|---|---|---|---|
+| Zeyad | | | | |
+| Yousef | | | | |
+| Victor | | | | |
+| Maria | | | | |
+| Patrick | | | | |
 
 ### Key Decisions
-_To be updated._
+- **Prototype priority:** Animated home simulation.
+- **Deferred feature:** Monitoring dashboard and its alert-response interface.
+- **Target:** Demonstrate the simulation prototype at the 16 November workshop.
+- **Still to decide:** Which events and animations will be functional in the first prototype.
 
-### Challenges
-_To be updated._
+### Prototype Requirements for 16 November
+- [ ] Display a home layout with bedroom, bathroom, kitchen and living room.
+- [ ] Represent the older resident visually.
+- [ ] Animate movement between rooms according to the daily routine.
+- [ ] Demonstrate at least one simulated household incident, if feasible.
+- [ ] Explain how sensors and alerts will be integrated later.
+- [ ] Prepare a short prototype demonstration for the workshop.
+- [ ] Show any references of already built smart home systems for the elderly (Research Lead)
+
+### Challenges / Open Questions
+- Decide how to animate the resident and home environment.
+- Decide which incidents are realistic to implement by the workshop.
+- Confirm the minimum working prototype with the team.
+- Agree on how simulation timing and random events will work.
 
 ### Next Steps
-_To be updated._
+- Victor and Maria: coordinate the first simulation implementation.
+- Yousef: provide research findings relevant to the simulation.
+- Patrick: identify what the prototype should eventually log for evaluation.
+- Zeyad: coordinate progress, documentation and workshop preparation.
+
+### Workshop
+**16 November 2026 — Prototype presentation**
+
+### Notes After Workshop
+_To be completed after receiving feedback._
