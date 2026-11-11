@@ -67,7 +67,7 @@ Each member should fill in their own row before the next workshop. Include compl
 
 | Member | Work Completed This Week | Evidence / GitHub Links | Problems / Blockers | Next Task |
 |---|---|---|---|---|
-| Zeyad | | | | |
+| Zeyad | Coordinated the group's project planning, received and discussed lecturer feedback, helped revise the prototype scope to focus on the home simulation, and organized the GitHub repository, Wiki, Issues and Project Board.| | | |
 | Yousef | | | | |
 | Victor | | | | |
 | Maria | | | | |
