@@ -100,6 +100,8 @@ Each member should fill in their own row before the next workshop. Include compl
 - Patrick: identify what the prototype should eventually log for evaluation.
 - Zeyad: coordinate progress, documentation and workshop preparation.
 
+**16 November 2026 - Comitted a prototype evaluation on wiki (Patrick)
+
 ### Workshop
 **16 November 2026 — Prototype presentation**
 
