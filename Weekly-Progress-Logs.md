@@ -71,7 +71,7 @@ Each member should fill in their own row before the next workshop. Include compl
 | Yousef | | | | |
 | Victor | | | | |
 | Maria | | | | |
-| Patrick | | | | |
+| Patrick |Comitted a Prototype evaluation on wiki|https://github.com/zeyadzido1-alt/HCI_GP_AB1/wiki/User-Evaluation | | Finalize and finish user evaluation based on requests and revisions|
 
 ### Key Decisions
 - **Prototype priority:** Animated home simulation.
@@ -100,7 +100,6 @@ Each member should fill in their own row before the next workshop. Include compl
 - Patrick: identify what the prototype should eventually log for evaluation.
 - Zeyad: coordinate progress, documentation and workshop preparation.
 
-## 16 November 2026 - Comitted a prototype evaluation on wiki (Patrick)
 
 ### Workshop
 **16 November 2026 — Prototype presentation**
