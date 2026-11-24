@@ -1,108 +1,234 @@
-# Weekly Progress Logs
 
 This page records our group's weekly progress, individual contributions, decisions, challenges and upcoming tasks throughout the HCI project.
 
+# Weekly Progress Logs
+
+This page documents weekly project progress, individual contributions, challenges and upcoming tasks. Each member is responsible for updating their own contribution and providing supporting evidence where possible.
+
 ---
 
-## Week of 2 November 2026
+## Week 1 — 2–8 November 2026
 
 ### Work Completed
-- Selected Project #5 — Quiet Care (modified).
-- Agreed on a browser-based smart-home monitoring simulator.
-- Defined the animated four-room layout and daily routine.
-- Proposed randomized safety events, simulated sensors and severity-based notifications.
-- Finalized the research question.
-- Assigned roles to all five group members.
-- Created and updated the GitHub Wiki Home, Project Plan and Team Roles pages.
+
+- Selected Project #5 — Quiet Care (Modified).
+- Established the project concept and research question.
+- Defined the four-room apartment and proposed daily routine.
+- Proposed randomized household incidents, simulated sensors and severity-based alerts.
+- Assigned team roles and responsibilities.
+- Established the GitHub repository, Wiki, Issues and Project Board.
 
 ### Individual Contributions
-| Member | Contribution |
-|---|---|
-| Zeyad | Coordinated project planning, documented the concept and organized the GitHub Wiki. |
-| Yousef | Research lead assigned; literature review and user research about if this has been done before and if so how (pending)|
-| Victor | Design lead assigned; interface sketches and checking design techniques and choices that make the protoype look better (pending)|
-| Maria | Implementation lead assigned; prototype development and any improvements to the prtotype that can be made pending  |
-| Patrick | Evaluation lead assigned; study design and evaluation processes with this sort of situation pending |
 
-### Key Decisions
-- The application will run in a web browser.
-- The interface will show a home simulation alongside a monitoring dashboard.
-- The home will contain a bedroom, bathroom, kitchen and living room.
-- The resident will follow one scripted daily routine.
-- Randomly selected incidents will occur during each simulation.
-- Users will respond to alerts by selecting an appropriate contact option.
-- All sensors will be simulated rather than connected to physical hardware.
+| Member | Work Completed | Evidence / GitHub Links | Challenges / Blockers |
+|---|---|---|---|
+| Zeyad | Coordinated project planning, documented the concept and organized GitHub. | | |
+| Yousef | Assigned responsibility for background research and literature review. | | |
+| Victor | Assigned responsibility for prototype design and interface development. | | |
+| Maria | Assigned responsibility for prototype implementation. | | |
+| Patrick | Assigned responsibility for evaluation planning and methodology. | | |
 
 ### Challenges and Open Questions
-- Finalize the 10–12 event types.
-- Define severity levels and appropriate responses.
-- Decide how to compare notification styles in the evaluation.
-- Confirm the final project name and lecturer approval for the modified scope.
-- Finalize which perspective we want the app and simulation to have (who is the app made for (eg caregiver, family member, the elderly themselves)
 
-### Next Steps
-- Research existing smart-home monitoring systems.
-- Prepare and conduct interviews with 3–5 potential users.
-- Draft initial user requirements.
-- Begin interface sketches and storyboards.
-- Set up GitHub Issues and assign tasks.
+- Finalizing household incidents and appropriate responses.
+- Determining the target users and monitoring perspective.
+- Defining the evaluation methodology.
+- Confirming the modified project scope with the lecturer.
 
 ---
 
-## Week of 9 November 2026
+## Week 2 — 9–15 November 2026
 
-### Weekly Objective
-Prepare a working prototype of the animated smart-home simulation for the workshop to present it on 16 November 2026.
+### Work Completed
 
-### Progress and Lecturer Feedback
-- Presented the modified Project #5 concept to the lecturer and received positive feedback.
-- Agreed to prioritize the animated home simulation for the first prototype.
-- Deferred the monitoring application's one-third-screen dashboard to a later development stage.
-- The simulation will remain focused on the older adult's daily routine and possible household incidents.
-(This is for now (the present time of week is the 9th of Nov), and we will see what we can add when we finish initial implementation.
+- Received positive lecturer feedback on the proposed project.
+- Revised the implementation scope to prioritize the apartment simulation.
+- Temporarily deferred the caregiver monitoring dashboard.
+- Researched existing smart-home monitoring systems and realistic household incidents.
+- Developed the initial apartment layout and simulation functionality.
+- Updated GitHub issues to reflect the revised scope.
+- Established initial prototype evaluation requirements.
 
 ### Individual Contributions
 
-Each member should fill in their own row before the next workshop. Include completed work, links to GitHub commits or files where possible, and any blockers.
+| Member | Work Completed | Evidence / GitHub Links | Challenges / Blockers |
+|---|---|---|---|
+| Zeyad | Coordinated project planning, discussed lecturer feedback, revised the prototype scope and updated GitHub documentation and tasks. | | Finalizing household incidents and their implementation. |
+| Yousef | | | |
+| Victor | | | |
+| Maria | | | |
+| Patrick | Documented initial prototype evaluation requirements in the Wiki. | [User Evaluation](https://github.com/zeyadzido1-alt/HCI_GP_AB1/wiki/User-Evaluation) | |
 
-| Member | Work Completed This Week | Evidence / GitHub Links | Problems / Blockers | Next Task |
-|---|---|---|---|---|
-| Zeyad | Coordinated the group's project planning, received and discussed lecturer feedback, helped revise the prototype scope to focus on the home simulation, and organized the GitHub repository, Wiki, Issues and Project Board.| |Finalizing the 10-12 events thatll happen and the decision on how well implement them | |
-| Yousef | | | | |
-| Victor | | | | |
-| Maria | | | | |
-| Patrick |Comitted a Prototype evaluation on wiki|https://github.com/zeyadzido1-alt/HCI_GP_AB1/wiki/User-Evaluation | | Finalize and finish user evaluation based on requests and revisions|
+### Challenges and Open Questions
 
-### Key Decisions
-- **Prototype priority:** Animated home simulation.
-- **Deferred feature:** Monitoring dashboard and its alert-response interface.
-- **Target:** Demonstrate the simulation prototype at the 16 November workshop.
-- **Still to decide:** Which events and animations will be functional in the first prototype.
+- Establishing a realistic and manageable prototype scope.
+- Determining the animation and character movement approach.
+- Deciding which household incidents to implement.
+- Establishing simulation timing and event generation.
 
-### Prototype Requirements for 16 November
-- [ ] Display a home layout with bedroom, bathroom, kitchen and living room.
-- [ ] Represent the older resident visually.
-- [ ] Animate movement between rooms according to the daily routine.
-- [ ] Demonstrate at least one simulated household incident, if feasible.
-- [ ] Explain how sensors and alerts will be integrated later.
-- [ ] Prepare a short prototype demonstration for the workshop.
-- [ ] Show any references of already built smart home systems for the elderly (Research Lead)
+---
 
-### Challenges / Open Questions
-- Decide how to animate the resident and home environment.
-- Decide which incidents are realistic to implement by the workshop.
-- Confirm the minimum working prototype with the team.
-- Agree on how simulation timing and random events will work.
+## Week 3 — 16–22 November 2026
 
-### Next Steps
-- Victor and Maria: coordinate the first simulation implementation.
-- Yousef: provide research findings relevant to the simulation.
-- Patrick: identify what the prototype should eventually log for evaluation.
-- Zeyad: coordinate progress, documentation and workshop preparation.
+### Work Completed
 
+- Completed the first interactive apartment prototype.
+- Implemented a four-room apartment using HTML, CSS, JavaScript and SVG graphics.
+- Implemented character movement, collision detection, sleeping interactions and day–night cycles.
+- Completed background research into existing monitoring systems and household safety incidents.
+- Successfully deployed the working prototype through GitHub Pages.
+- Prepared presentation slides and supporting speaker notes.
+- Delivered the second project presentation on 17 November.
+- Identified development priorities for the next prototype iteration.
 
-### Workshop
-**16 November 2026 — Prototype presentation**
+### Individual Contributions
 
-### Notes After Workshop
-_To be completed after receiving feedback._
+| Member | Work Completed | Evidence / GitHub Links | Challenges / Blockers |
+|---|---|---|---|
+| Zeyad | Configured GitHub Pages, resolved deployment issues, prepared presentation materials and delivered the group presentation. | [Live Prototype](https://zeyadzido1-alt.github.io/HCI_GP_AB1/) | The six-minute presentation limit restricted the amount of work that could be demonstrated. |
+| Yousef | | | |
+| Victor | | | |
+| Maria | | | |
+| Patrick | | | |
+
+### Presentation and Progress Review
+
+The initial prototype established the technical and visual foundation of the project. The next development phase will focus on transitioning from a manually controlled apartment simulation to an automated smart-home monitoring system suitable for user evaluation.
+
+### Challenges and Open Questions
+
+- Automating the resident's daily routine.
+- Integrating household incidents and simulated sensors.
+- Developing severity-based alerts and response options.
+- Ensuring the prototype addresses the research question.
+- Managing the remaining development time while allowing sufficient time for user testing.
+
+---
+
+## Week 4 — 23–29 November 2026
+
+### Weekly Objective
+
+Progress towards a functional smart-home monitoring prototype and prepare the requirements for participant evaluation.
+
+### Work Completed So Far
+
+- Reviewed the progress of the initial prototype.
+- Created and assigned GitHub issues #6–#11.
+- Confirmed completion of the initial five GitHub issues.
+- Updated the Project Board with the next development tasks.
+- Created the Design and Prototyping Wiki page.
+- Created the Meeting Notes and Decisions Wiki page.
+- Updated the weekly progress documentation.
+
+### Assigned Tasks
+
+| Member | Task | GitHub Issue |
+|---|---|---|
+| Victor and Maria | Review evaluation standards and implementation requirements. | #6 |
+| Maria | Implement automated daily routine. | #7 |
+| Victor | Design incident visuals and alerts. | #8 |
+| Yousef | Finalize incident definitions and research. | #9 |
+| Patrick | Prepare user testing protocol. | #10 |
+| Zeyad | Coordinate milestones and documentation. | #11 |
+
+### Individual Contributions
+
+| Member | Work Completed | Evidence / GitHub Links | Challenges / Blockers |
+|---|---|---|---|
+| Zeyad | Created and assigned new GitHub issues, reviewed project progress and updated Wiki documentation. | | |
+| Yousef | | | |
+| Victor | | | |
+| Maria | | | |
+| Patrick | | | |
+
+### Proposed Upcoming Milestones
+
+- 29 November: Complete core simulation improvements.
+- 6 December: Complete an evaluation-ready prototype.
+- 13 December: Complete participant testing and initial analysis.
+- 17 December: Finalize the report, code and documentation.
+
+---
+
+## Week 5 — 30 November–6 December 2026
+
+### Weekly Objective
+
+Complete the core monitoring functionality and prepare the prototype for user evaluation.
+
+### Work Completed
+
+- 
+
+### Individual Contributions
+
+| Member | Work Completed | Evidence / GitHub Links | Challenges / Blockers |
+|---|---|---|---|
+| Zeyad | | | |
+| Yousef | | | |
+| Victor | | | |
+| Maria | | | |
+| Patrick | | | |
+
+### Challenges and Next Steps
+
+- 
+
+---
+
+## Week 6 — 7–13 December 2026
+
+### Weekly Objective
+
+Conduct participant evaluations, analyse results and address usability issues.
+
+### Work Completed
+
+- 
+
+### Individual Contributions
+
+| Member | Work Completed | Evidence / GitHub Links | Challenges / Blockers |
+|---|---|---|---|
+| Zeyad | | | |
+| Yousef | | | |
+| Victor | | | |
+| Maria | | | |
+| Patrick | | | |
+
+### Challenges and Next Steps
+
+- 
+
+---
+
+## Week 7 — 14–18 December 2026
+
+### Weekly Objective
+
+Complete the final presentation, report, implementation and submission requirements.
+
+### Work Completed
+
+- 
+
+### Individual Contributions
+
+| Member | Work Completed | Evidence / GitHub Links | Challenges / Blockers |
+|---|---|---|---|
+| Zeyad | | | |
+| Yousef | | | |
+| Victor | | | |
+| Maria | | | |
+| Patrick | | | |
+
+### Final Review
+
+- [ ] Final prototype tested.
+- [ ] Evaluation results documented.
+- [ ] Final report completed.
+- [ ] Final presentation completed.
+- [ ] Individual contributions documented.
+- [ ] GitHub repository and Wiki updated.
+- [ ] Final submission completed.
