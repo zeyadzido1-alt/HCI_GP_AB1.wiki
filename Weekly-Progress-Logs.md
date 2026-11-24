@@ -1,8 +1,6 @@
 
 This page records our group's weekly progress, individual contributions, decisions, challenges and upcoming tasks throughout the HCI project.
 
-# Weekly Progress Logs
-
 This page documents weekly project progress, individual contributions, challenges and upcoming tasks. Each member is responsible for updating their own contribution and providing supporting evidence where possible.
 
 ---
