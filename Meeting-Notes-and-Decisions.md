@@ -1,7 +1,7 @@
 
 # Meeting Notes and Decisions
 
-## Week 1 — 2–8 November 2026
+## Week 1 — (2–8 November 2026)
 
 ### Initial Project Planning
 
@@ -11,7 +11,7 @@
 - Established the GitHub repository, Wiki and Project Board.
 - Agreed to use simulated sensors rather than physical hardware.
 
-## Week 2 — 9–15 November 2026
+## Week 2 — (9–15 November 2026)
 
 ### Lecturer Feedback and Revised Scope
 
@@ -25,7 +25,7 @@ Following positive feedback from the lecturer, the group decided to prioritize t
 - Research realistic household incidents and potential sensors.
 - Prepare an interactive prototype for the second presentation.
 
-## Week 3 — 16–22 November 2026
+## Week 3 — (16–22 November 2026)
 
 ### Prototype Presentation and Progress Review
 
@@ -41,7 +41,7 @@ Following positive feedback from the lecturer, the group decided to prioritize t
 - Prioritize functionality relevant to the research question.
 - Allocate sufficient time for participant testing and evaluation.
 
-## Week 4 — 23–29 November 2026
+## Week 4 — (23–29 November 2026)
 
 ### Development Planning
 
