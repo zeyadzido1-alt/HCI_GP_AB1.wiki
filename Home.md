@@ -1,58 +1,64 @@
-## HCI Group Project (Quiet Care) — LZSCC.241
 
-**Welcome to our Human-Computer Interaction group project wiki.**
+# Quiet Care — HCI Group Project
 
-University: Lancaster University Leipzig
-Module: LZSCC.241 — Human-Computer Interaction
-Repository: HCI_GP_AB1
-Project Title: "Quiet care: a subtle smart home for older adults living alone"
-Project Brief: Smart home for older adults
-Final Submission: 18 December 2026
+**University:** Lancaster University Leipzig  
+**Module:** LZSCC.241 — Human-Computer Interaction  
+**Project:** #5 — Quiet Care (Modified)  
+**Final Submission:** 18 December 2026  
 
+## Project Overview
 
-## Project Overview:
-This project involves researching a human-computer interaction problem, designing and implementing an interactive prototype, evaluating it with users, and reporting the findings. The project will follow the structure and requirements outlined in the HCI Group Project — Structure and Framework document.
-
-
-## Wiki Navigation
-The following pages will document our work throughout the project:
-
-1) [[Project Plan]]
-2) [[Team Roles and Contributions]]
-3) [[Weekly Progress Logs]]
-4) [[Research and Requirements]]
-5) [[Design and Prototyping]]
-6) [[User Evaluation]]
-7) [[Meeting Notes and Decisions]]
+Quiet Care is a browser-based smart-home simulation exploring how carers identify and respond to safety risks involving older adults living alone through simulated sensors and severity-based alerts.
 
 ## Research Question
 
 How effectively can a smart-home system use severity-based alerts to help carers identify and respond to risks involving older adults living alone, while maintaining trust and minimizing intrusiveness?
 
-## Team Roles
+## Current Project Status
 
-| Member | Role |
+**Last updated: 24 November 2026**
+
+- [x] Project planning and scope definition
+- [x] Initial background research
+- [x] First interactive apartment prototype
+- [x] GitHub Pages deployment
+- [x] Second project presentation
+- [ ] Automated daily routine
+- [ ] Household incidents and simulated sensors
+- [ ] Severity-based alerts and response options
+- [ ] Participant evaluation
+- [ ] Final report and presentation
+
+## Wiki Navigation
+
+| Page | Purpose |
 |---|---|
-| Zeyad | Project Manager; Documentation Co-Lead |
-| Yousef | Research Lead; Documentation Co-Lead |
-| Victor | Design Lead; Implementation Co-Lead |
-| Maria | Implementation Co-Lead |
-| Patrick | Evaluation Lead |
+| [[Project Plan]] | Project scope, requirements and development objectives |
+| [[Team Roles and Contributions]] | Team responsibilities and contribution tracking |
+| [[Weekly Progress Logs]] | Weekly progress and individual contributions |
+| [[Research and Requirements]] | Background research and system requirements |
+| [[Design and Prototyping]] | Design decisions and prototype development |
+| [[User Evaluation]] | Evaluation methodology, testing and results |
+| [[Meeting Notes and Decisions]] | Group decisions and development milestones |
 
-All members contribute to research, design, implementation, evaluation and documentation as needed.
+## Important Deadlines
 
+| Date | Milestone |
+|---|---|
+| 17 November | Second presentation — completed |
+| 29 November | Core simulation improvements — internal target |
+| 30 November | Third presentation slides submission |
+| 1 December | Third presentation |
+| 6 December | Evaluation-ready prototype — internal target |
+| 13 December | User testing and analysis — internal target |
+| 14 December | Final presentation slides submission |
+| 15 December | Final presentation |
+| 17 December | Internal completion deadline |
+| 18 December | Final report and code submission |
 
-## Important Deadlines: 
-Milestone | Date
-Project selection and initial plan | Week starting 26 October
-Presentation 2 | 17 November 2026
-Presentation 3 | 1 December 2026
-Final Presentation | 15 December 2026
-Final Code and Report Submission | 18 December 2026
+## Quick Links
 
-## Project Documentation
-
-This wiki will be updated throughout the project to record weekly progress, individual contributions, design decisions, research findings, implementation progress, and evaluation results.
-
-
-
+- [Live Simulation](https://zeyadzido1-alt.github.io/HCI_GP_AB1/)
+- [GitHub Repository](https://github.com/zeyadzido1-alt/HCI_GP_AB1)
+- [GitHub Issues](https://github.com/zeyadzido1-alt/HCI_GP_AB1/issues)
+- [Project Board](https://github.com/users/zeyadzido1-alt/projects/1)
