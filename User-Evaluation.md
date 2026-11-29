@@ -12,8 +12,7 @@ We will run a within-subject test with 5 to 10 participants (mainly classmates/f
 
 - **Condition A (Standard Alarms):** Loud/bright pop-ups whenever something looks off.
 - **Condition B (Calm Cues):** Gentle screen colour shifts, soft audio, and an "I'm fine" button before escalating to the carer.
-- **Condition C (Our Custom Design):** ## Condition C — Choose-Your-Coverage (Proposal)
-
+- **Condition C (Our Custom Design):** ##Choose-Your-Coverage 
 Before the session, the participant switches devices on one by one.
 Each device adds intrusiveness points, and a meter shows the running total:
 
