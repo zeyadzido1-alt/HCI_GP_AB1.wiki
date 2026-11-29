@@ -53,8 +53,8 @@ This page documents weekly project progress, individual contributions, challenge
 |---|---|---|---|
 | Zeyad | Coordinated project planning, discussed lecturer feedback, revised the prototype scope and updated GitHub documentation and tasks. | | Finalizing household incidents and their implementation. |
 | Yousef | | | |
-| Victor | | | |
-| Maria | | | |
+| Victor | | | |Contributed to finished prototype with basic movements.
+| Maria | | | |Contributed to finished prototype with basic movements.
 | Patrick | Documented initial prototype evaluation requirements in the Wiki. | [User Evaluation](https://github.com/zeyadzido1-alt/HCI_GP_AB1/wiki/User-Evaluation) | |
 
 ### Challenges and Open Questions
@@ -85,8 +85,8 @@ This page documents weekly project progress, individual contributions, challenge
 |---|---|---|---|
 | Zeyad | Configured GitHub Pages, resolved deployment issues, prepared presentation materials and delivered the group presentation. | [Live Prototype](https://zeyadzido1-alt.github.io/HCI_GP_AB1/) | The six-minute presentation limit restricted the amount of work that could be demonstrated. |
 | Yousef | | | |
-| Victor | | | |
-| Maria | | | |
+| Victor | | | |Worked on perfecting the game.js locally, didn't push to remote repository.
+| Maria | | | |Worked on perfecting the svgs and collisions locally, didn't push to remote repository.
 | Patrick | | | |
 
 ### Presentation and Progress Review
