@@ -12,7 +12,33 @@ We will run a within-subject test with 5 to 10 participants (mainly classmates/f
 
 - **Condition A (Standard Alarms):** Loud/bright pop-ups whenever something looks off.
 - **Condition B (Calm Cues):** Gentle screen colour shifts, soft audio, and an "I'm fine" button before escalating to the carer.
-- **Condition C (Our Custom Design):** [Still in the making].
+- **Condition C (Our Custom Design):** ## Condition C — Choose-Your-Coverage (Proposal)
+
+Before the session, the participant switches devices on one by one.
+Each device adds intrusiveness points, and a meter shows the running total:
+
+| Device | Points |
+|---|---|
+| Motion sensor (per room) | +1 |
+| Smart speaker (per room) | +1 |
+| Pill dispenser reminders | +2 |
+| Auto stove shut-off | +2 |
+| Camera with AI tracking (per room) | +3 |
+| Bedroom camera (optional) | +4 |
+
+There is never a camera in the bathroom.
+
+More devices mean better detection but a higher intrusiveness score,
+so the privacy vs. safety trade-off is visible as the participant builds
+the setup. The final score is logged for each participant.
+
+Alerts go to different people depending on severity:
+- Low → caretaker (check-in, e.g. slept too long)
+- Medium → caretaker + family (e.g. in the bathroom too long)
+- High → emergency services, with caretaker + family informed (e.g. fall)
+
+Main HCI question: was the notification clear enough for the caretaker to
+respond in time?.
 
 Before starting, each person gets a 1-minute practice run to learn the layout.
 
