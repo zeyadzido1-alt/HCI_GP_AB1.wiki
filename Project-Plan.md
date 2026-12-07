@@ -5,15 +5,19 @@
 
 **Module:** LZSCC.241 — Human-Computer Interaction  
 **Project:** #5 — Quiet Care (Modified)  
-**Format:** Browser-based interactive smart-home simulation  
+**Format:** Browser-based interactive smart-home simulation
 
-Quiet Care is an interactive simulation designed to investigate how carers identify and respond to potential safety incidents involving older adults living alone.
+Quiet Care investigates how different smart-home monitoring and notification designs affect user behaviour, trust, perceived intrusiveness and autonomy.
 
-Following positive lecturer feedback, the group prioritized the development of the home simulation before introducing monitoring functionality, severity-based alerts and caregiver interactions.
+The project evolved from an automated resident simulation with a caregiver dashboard into an interactive experience where participants directly control the resident.
 
 ## 2. Research Question
 
+**Original research question:**
+
 How effectively can a smart-home system use severity-based alerts to help carers identify and respond to risks involving older adults living alone, while maintaining trust and minimizing intrusiveness?
+
+Following the development of the prototype, the evaluation now focuses on the resident's experience of different monitoring and notification designs.
 
 ## 3. Simulation Design
 
@@ -24,11 +28,13 @@ The simulation represents an older adult living in a four-room apartment:
 - Kitchen
 - Living room
 
-**Proposed automated daily routine:** Wake up → Bathroom → Prepare breakfast → Eat → Wash hands → Relax → Sleep.
+Participants complete daily household tasks, experience simulated incidents and respond to monitoring alerts across three experimental conditions:
 
-Randomly selected household incidents will occur during the simulation. These incidents will be detected through simulated sensors and communicated to participants through severity-based alerts.
+- Home A — Standard.
+- Home B — Calm.
+- Home C — Custom.
 
-The final prototype should allow participants to identify potential risks, interpret alerts and select appropriate responses.
+Further design details are available in [[Design and Prototyping]].
 
 ## 4. Development Phases
 
@@ -37,108 +43,95 @@ The final prototype should allow participants to identify potential risks, inter
 **Status: Completed**
 
 - [x] Design and implement the four-room apartment.
-- [x] Represent the older resident visually.
-- [x] Implement interactive character movement.
-- [x] Implement collision detection.
-- [x] Implement sleeping and waking interactions.
-- [x] Introduce day, sunset and night cycles.
+- [x] Implement character movement and collision detection.
+- [x] Implement household interactions and day–night cycles.
 - [x] Deploy the prototype through GitHub Pages.
 - [x] Present the initial prototype on 17 November.
 
-[Access the current prototype](https://zeyadzido1-alt.github.io/HCI_GP_AB1/)
+### Phase 2 — Simulation and Incident Development
 
-### Phase 2 — Automated Simulation and Incident Development
+**Status: Completed**
 
-**Target: 29 November 2026**
-
-- [ ] Automate the resident's daily routine.
-- [ ] Finalize household incident definitions.
-- [ ] Define simulated sensors for each incident.
-- [ ] Establish incident severity levels.
-- [ ] Develop visual representations of household incidents.
-- [ ] Review implementation requirements against evaluation objectives.
+- [x] Implement participant-controlled daily tasks.
+- [x] Define household incidents and simulated sensors.
+- [x] Establish incident severity levels.
+- [x] Develop incident visuals and response options.
 
 ### Phase 3 — Monitoring and Evaluation-Ready Prototype
 
-**Target: 6 December 2026**
+**Status: Nearly completed**
 
-- [ ] Integrate randomized household incidents.
-- [ ] Implement severity-based alerts.
-- [ ] Implement caregiver monitoring functionality.
-- [ ] Introduce appropriate response options.
-- [ ] Implement automatic interaction and response logging.
-- [ ] Integrate and test all essential functionality.
-- [ ] Conduct preliminary usability testing.
-
-The complexity of the monitoring interface will depend on the remaining development time. Functionality directly supporting the research question will take priority over additional visual features.
+- [x] Implement three experimental conditions.
+- [x] Integrate monitoring devices and notification interfaces.
+- [x] Implement customizable monitoring.
+- [x] Implement automatic logging and CSV generation.
+- [x] Integrate questionnaires.
+- [x] Conduct preliminary testing with six participants.
+- [x] Present preliminary findings on 1 December.
+- [ ] Confirm final questionnaires and freeze the prototype.
 
 ### Phase 4 — User Evaluation
 
-**Target: 13 December 2026**
+**Target: 7–12 December 2026**
 
-- [ ] Finalize the participant testing protocol.
-- [ ] Prepare participant instructions and consent materials.
-- [ ] Conduct a pilot evaluation.
-- [ ] Recruit and test at least five participants.
-- [ ] Collect quantitative and qualitative data.
-- [ ] Analyse evaluation results.
-- [ ] Identify usability issues and potential improvements.
+- [x] Prepare the standardized participant testing protocol.
+- [x] Establish participant IDs and testing responsibilities.
+- [ ] Conduct final participant testing.
+- [ ] Collect and consolidate quantitative and qualitative data.
+- [ ] Analyse results and compare experimental conditions.
+- [ ] Identify key findings and limitations.
 
 ### Phase 5 — Final Report and Submission
 
 **Internal target: 17 December 2026**
 
 - [ ] Complete the final presentation.
-- [ ] Document the design and implementation process.
-- [ ] Present and discuss evaluation findings.
-- [ ] Discuss limitations and future improvements.
-- [ ] Finalize the report and references.
+- [ ] Complete the final report and references.
 - [ ] Review individual contributions.
-- [ ] Finalize the source code and GitHub documentation.
-- [ ] Complete the official submission.
+- [ ] Finalize source code and GitHub documentation.
+- [ ] Complete quality control and official submission.
 
 ## 5. Evaluation
 
-Participants will act as carers responding to simulated household incidents.
+Participants control the resident and experience all three experimental conditions.
 
-The evaluation will focus on:
+The evaluation focuses on:
 
-- Response accuracy.
-- Response time.
-- Perceived appropriateness of alert severity.
-- Trust in the monitoring system.
-- Perceived intrusiveness.
+- Response accuracy and response time.
+- Notification severity and interruption.
+- Trust and perceived intrusiveness.
 - Overall usability.
+- Monitoring preferences and autonomy.
 
-We aim to recruit at least five participants, with a preferred target of ten where feasible.
+The final evaluation targets 30–35 participants, with seven participants allocated to each group member.
 
-The detailed methodology, participant instructions, data collection procedures and evaluation results will be documented in the [[User Evaluation]] page.
+Detailed methodology and results are documented in [[User Evaluation]].
 
 ## 6. Technology
 
-The prototype uses:
-
 - HTML — application structure.
-- CSS — interface styling and visual presentation.
-- JavaScript — simulation logic, interactions and event handling.
-- SVG — apartment, character and environmental graphics.
-- GitHub Pages — browser-based prototype deployment.
+- CSS — interface styling.
+- JavaScript — simulation logic and interactions.
+- SVG — apartment and environmental graphics.
+- GitHub Pages — prototype deployment.
 - GitHub Issues and Project Board — task management.
 
-All household sensors and incidents will be simulated. No physical sensors or additional hardware are required.
+All sensors and household incidents are simulated. No physical hardware is required.
 
-## 7. Project Priorities
+## 7. Remaining Milestones
 
-Given the remaining development time, the group will prioritize:
+| Date | Milestone |
+|---|---|
+| 7 December | Confirm questionnaires and freeze prototype |
+| 9 December | Complete participant testing and hold group meeting |
+| 10 December | Consolidate participant data (proposed) |
+| 12 December | Complete initial analysis and visualizations (proposed) |
+| 14 December | Finalize presentation slides |
+| 15 December | Final presentation |
+| 17 December | Internal completion deadline |
+| 18 December | Official submission, subject to Moodle confirmation |
 
-1. A functional automated simulation.
-2. Realistic household incidents.
-3. Clear severity-based alerts and response options.
-4. Reliable evaluation data collection.
-5. Participant testing and analysis.
-6. Final report and documentation.
-
-Additional features and visual improvements will be considered only where they do not compromise these priorities.
+The remaining priorities are consistent participant testing, reliable data collection, analysis and completion of the final deliverables.
 
 ---
 
@@ -151,7 +144,8 @@ Additional features and visual improvements will be considered only where they d
 - [[User Evaluation]]
 - [[Meeting Notes and Decisions]]
 
-**Project management:**
+**Project links:**
 
+- [Live Prototype](https://zeyadzido1-alt.github.io/HCI_GP_AB1/)
 - [GitHub Issues](https://github.com/zeyadzido1-alt/HCI_GP_AB1/issues)
 - [Project Board](https://github.com/users/zeyadzido1-alt/projects/1)
