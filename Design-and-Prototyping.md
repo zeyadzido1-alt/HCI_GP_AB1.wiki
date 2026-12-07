@@ -46,6 +46,11 @@ The current prototype contains three experimental conditions.
 
 Home A and Home B primarily compare notification design, while Home C additionally introduces control over monitoring coverage.
 
+
+### Carer Interface
+
+The prototype includes a separate read-only carer interface displaying household alerts, resident status and task progress. Participants continue to interact with the simulation from the resident's perspective.
+
 ## Interaction Design
 
 Participants navigate the apartment, complete daily tasks and respond to household incidents.
