@@ -1,8 +1,8 @@
- 
+
 # Research and Requirements
 
 **Research Lead:** Yousef  
-**Last updated:** 24 November 2026
+**Last updated:** 7 December 2026
 
 ## 1. Research Objectives
 
@@ -11,7 +11,7 @@ The research aims to establish:
 - Common household safety risks affecting older adults living alone.
 - Existing smart-home monitoring solutions and their limitations.
 - Suitable sensors for detecting household incidents.
-- Appropriate alert severity levels and caregiver responses.
+- Appropriate alert severity levels and response options.
 - The relationship between safety, privacy, trust and perceived intrusiveness.
 
 ## 2. Existing Smart-Home Monitoring Systems
@@ -24,8 +24,6 @@ The initial background research identified the following existing solutions:
 | CarePredict Tempo | Activity monitoring and behavioural pattern detection. | Identifying unusual activity and changes in daily routines. |
 | Lively Home / Healthsense | Home-based activity and safety monitoring. | Unobtrusive monitoring through household sensors. |
 
-Further research should examine the advantages, limitations and interaction designs of these systems.
-
 ## 3. Academic Literature
 
 Initial research identified literature relating to:
@@ -36,11 +34,11 @@ Initial research identified literature relating to:
 - Privacy and trust in elderly monitoring systems.
 - Alert effectiveness and caregiver decision-making.
 
-Full academic references, publication links and relevant findings are to be added by the Research Lead.
+Full academic references and relevant findings are to be added by the Research Lead.
 
 ## 4. Proposed Household Incidents
 
-The following incidents have been identified as potential candidates for the simulation.
+The following incidents were identified during the initial research and planning phase.
 
 | Incident | Simulated Sensor | Proposed Severity |
 |---|---|---|
@@ -53,7 +51,7 @@ The following incidents have been identified as potential candidates for the sim
 | Missed medication | Medication monitoring sensor | Context-dependent |
 | Unsafe room temperature | Temperature sensor | Context-dependent |
 
-These incidents and severity classifications are provisional. The final selection will depend on research findings, implementation feasibility and evaluation requirements.
+This table represents the original incident proposals rather than a complete list of implemented incidents.
 
 ## 5. Functional Requirements
 
@@ -62,13 +60,18 @@ These incidents and severity classifications are provisional. The final selectio
 | FR01 | Display a four-room apartment environment. | Completed |
 | FR02 | Visually represent the older resident. | Completed |
 | FR03 | Support character movement and environmental interactions. | Completed |
-| FR04 | Simulate an automated daily routine. | Pending |
-| FR05 | Generate household safety incidents. | Pending |
-| FR06 | Detect incidents through simulated sensors. | Pending |
-| FR07 | Display severity-based alerts. | Pending |
-| FR08 | Allow carers to select appropriate responses. | Pending |
-| FR09 | Record participant interactions, response accuracy and response times. | Pending |
-| FR10 | Provide monitoring information through an understandable interface. | Pending |
+| FR04 | Support participant-controlled daily tasks. | Completed — revised scope |
+| FR05 | Generate household safety incidents. | Completed |
+| FR06 | Detect incidents through simulated sensors. | Completed |
+| FR07 | Display severity-based alerts. | Completed |
+| FR08 | Allow participants to respond to monitoring alerts. | Completed — revised scope |
+| FR09 | Record participant interactions and response data. | Implemented |
+| FR10 | Provide monitoring information through an understandable interface. | Implemented |
+| FR11 | Support Standard, Calm and Custom monitoring conditions. | Completed |
+| FR12 | Allow participants to customize monitoring devices. | Completed |
+| FR13 | Collect questionnaire responses and export evaluation data. | Implemented — final verification pending |
+
+FR04 and FR08 were revised following the transition from an automated resident and caregiver dashboard to a participant-controlled simulation.
 
 ## 6. Non-Functional Requirements
 
@@ -82,39 +85,35 @@ These incidents and severity classifications are provisional. The final selectio
 | NFR06 | Compatibility | The prototype should run in a standard web browser without additional hardware. |
 | NFR07 | Performance | The simulation should run smoothly during participant evaluation. |
 
+These requirements will be considered during the final evaluation.
+
 ## 7. Research-Informed Design Principles
 
 - Prioritize meaningful alerts over unnecessary notifications.
 - Communicate incident severity clearly.
 - Avoid relying exclusively on colour to communicate urgency.
-- Provide understandable and appropriate response options.
+- Provide understandable response options.
 - Minimize intrusive monitoring.
-- Support informed caregiver decision-making.
-- Balance visual realism with usability and implementation feasibility.
+- Support user autonomy and monitoring preferences.
+- Balance visual realism with usability.
 
-## 8. User Research
+## 8. User Research and Preliminary Evaluation
 
-Prospective user research should investigate:
+Preliminary evaluation was conducted with six participants across the three experimental conditions.
 
-- Expectations of smart-home monitoring systems.
-- Perceptions of household safety risks.
-- Preferred notification and response methods.
-- Concerns regarding privacy and intrusiveness.
-- Factors influencing trust in automated monitoring.
+Initial findings highlighted differences in perceived usability, interruption and monitoring preferences.
 
-Interview findings and their implications for the prototype will be documented here once available.
+Detailed evaluation findings are documented in [[User Evaluation]].
+
+Any separate prospective user research findings should be documented by the Research Lead.
 
 ## 9. Outstanding Research Tasks
 
 - [ ] Add complete academic references and publication links.
 - [ ] Document findings from existing monitoring systems.
-- [ ] Document prospective user research.
-- [ ] Finalize the household incident selection.
-- [ ] Define severity classifications and appropriate responses.
-- [ ] Confirm simulated sensor requirements.
-- [ ] Communicate finalized requirements to the implementation and design leads.
-
-Related task: [Issue #9 — Finalize incident definitions and research](https://github.com/zeyadzido1-alt/HCI_GP_AB1/issues/9)
+- [ ] Document prospective user research findings.
+- [ ] Confirm the final implemented incident and sensor list.
+- [ ] Connect relevant literature to the final evaluation findings.
 
 ## 10. References
 
