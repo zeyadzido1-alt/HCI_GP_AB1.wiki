@@ -2,9 +2,15 @@
 # User Evaluation
 
 **Evaluation Lead:** Patrick  
-**Status:** Preliminary evaluation plan  
+**Last updated:** 7 December 2026  
+**Status:** Pilot evaluation completed; final evaluation in preparation.
 
-**Evaluation page is subjected to change as this is not the final version**
+## Original Evaluation Plan
+
+Sections 1–4 document the original evaluation methodology proposed during the initial development phase. They have been retained as a record of the project's development.
+
+The updated methodology and evaluation results are provided in the subsequent sections.
+
 
 ## 1. Study Setup
 
@@ -74,98 +80,166 @@ For our first pilot test, we will run a 3-minute scripted day with four steps:
 
 ---
 
-## Additional Evaluation Planning
+---
 
-The following sections identify additional requirements and outstanding decisions for review by the Evaluation Lead. They do not replace the preliminary methodology above.
+# Updated Evaluation Methodology — December 2026
 
-## 5. Alignment with the Research Question
+The following methodology supersedes the original evaluation plan above and reflects the current prototype.
 
-The final evaluation should establish how effectively severity-based alerts support caregiver decision-making while maintaining trust and minimizing intrusiveness.
+## 5. Study Design
 
-Before finalizing the methodology, the group should confirm:
+The evaluation follows a within-subject design in which each participant experiences all three experimental conditions:
 
-- Whether participants will act as residents, carers or both.
-- How each experimental condition relates to the research question.
-- Whether all three conditions are feasible within the remaining development time.
-- How appropriate caregiver responses will be defined and measured.
-- Whether the proposed performance targets are suitable for the final simulation duration.
-- Whether usability will be measured separately for each condition or across the overall system.
+- Home A — Standard alarms.
+- Home B — Calm notifications.
+- Home C — Customizable monitoring.
 
-## 6. Participant Consent and Data Privacy
+Participants control the resident rather than acting as carers. They complete household tasks, experience incidents and respond to monitoring alerts.
 
-Before conducting participant testing:
+Home A and Home B primarily compare notification design, while Home C additionally investigates monitoring preferences and user autonomy.
 
-- Explain the purpose of the study and the participant's role.
-- Obtain informed consent.
-- Explain what interaction data will be collected.
-- Ensure participation is voluntary.
-- Allow participants to withdraw from the study.
-- Avoid collecting unnecessary personal information.
-- Store evaluation data securely.
-- Follow university requirements for participant research and data handling.
+## 6. Preliminary Evaluation
 
-Participant consent materials and instructions are to be prepared by the Evaluation Lead.
+The pilot evaluation involved:
 
-## 7. Evaluation Preparation Checklist
-
-### Study Design
-
-- [ ] Finalize experimental conditions.
-- [ ] Confirm participant roles and tasks.
-- [ ] Finalize incident scenarios.
-- [ ] Define correct and incorrect responses.
-- [ ] Finalize performance targets.
-- [ ] Prepare participant instructions.
-- [ ] Prepare consent materials.
-- [ ] Prepare questionnaires and interview questions.
-
-### Technical Requirements
-
-- [ ] Implement required household incidents.
-- [ ] Implement the agreed alert conditions.
-- [ ] Implement participant response options.
-- [ ] Implement automatic timestamp logging.
-- [ ] Implement CSV data export.
-- [ ] Verify that the collected data supports the evaluation metrics.
-- [ ] Conduct a pilot test before formal participant testing.
-
-### Participant Evaluation
-
-- [ ] Recruit at least five participants.
-- [ ] Conduct evaluation sessions.
-- [ ] Collect questionnaire responses.
-- [ ] Collect qualitative feedback.
-- [ ] Analyse quantitative and qualitative results.
-- [ ] Document findings, limitations and recommended improvements.
-
-## 8. Proposed Evaluation Timeline
-
-| Period | Objective |
-|---|---|
-| 23–29 November | Finalize evaluation methodology and communicate technical requirements to the implementation leads. |
-| 30 November–6 December | Verify evaluation functionality, prepare participant materials and conduct a pilot test. |
-| 7–13 December | Conduct participant testing and analyse collected data. |
-| 14–17 December | Incorporate evaluation findings into the final report and presentation. |
-
-These are proposed internal milestones, subject to group agreement and prototype readiness.
-
-## 9. Evaluation Results
-
-To be completed following participant testing.
-
-### Participant Overview
+- Six participants.
+- 18 simulated days across all three conditions.
+- 126 incident records.
+- Automatic interaction logs.
+- Questionnaires, including SUS.
+- Five post-game interview questions.
 
 ### Quantitative Results
 
-### Qualitative Feedback
+| Metric | Home A | Home B | Home C |
+|---|---|---|---|
+| Mean SUS score | 62.9 | 89.6 | 79.2 |
+| Median noticing rate | 0% | 25% | 100% |
+| Median severity matching | 58.3% | 50% | 58.3% |
+| Median serious response time | 2.75s | 4.13s | 4.00s |
+| Median perceived interruption | 4.5 | 2.5 | 2.5 |
+| Median feeling watched | 4 | 3 | 2 |
+| Median trust | 4 | 4 | 4 |
+| Median late tasks | 6.5 | 3.5 | 0.5 |
 
-### Comparison Between Experimental Conditions
+Subjective ratings use a 1–5 scale. Noticing refers to forgotten tasks rather than all household incidents.
 
-### Usability Findings
+Home C had five eligible participants for noticing and serious response time. A median noticing rate of 0% does not mean that no incidents were noticed.
 
-### Limitations
+### Qualitative Findings
 
-### Recommended Improvements
+- All six participants described the red alarms negatively.
+- Three participants reported dismissing red alerts.
+- Four participants preferred Home C for themselves, while two preferred Home B.
+- Some participants wanted earlier reminders for medication or door-related events.
+
+### Preliminary Conclusions
+
+Calmer notifications received higher usability ratings and were perceived as less disruptive. However, response accuracy and response times did not consistently improve.
+
+The pilot involved a small sample and was not fully counterbalanced. Home C also changes monitoring coverage, meaning differences cannot be attributed solely to notification design.
+
+These results were presented on 1 December and will be investigated further during the final evaluation.
+
+## 7. Final Participant Evaluation
+
+**Testing period:** 7–9 December 2026  
+**Target:** 30–35 participants
+
+Each group member is responsible for testing seven participants.
+
+| Researcher | Participant IDs |
+|---|---|
+| Patrick | PA1–PA7 |
+| Zeyad | PB1–PB7 |
+| Maria | PC1–PC7 |
+| Victor | PD1–PD7 |
+| Yousef | PE1–PE7 |
+
+### Condition Order
+
+The six possible condition orders are allocated across participants to reduce learning and order effects.
+
+The planned allocation for 35 participants is:
+
+| Order | Participants |
+|---|---|
+| ABC | 6 |
+| ACB | 6 |
+| BAC | 6 |
+| BCA | 6 |
+| CAB | 6 |
+| CBA | 5 |
+
+Researchers must follow the assigned orders in the standardized participant testing protocol.
+
+### Testing Procedure
+
+1. Confirm the approved prototype version.
+2. Assign the participant ID and condition order.
+3. Obtain consent and complete the initial questionnaire.
+4. Explain the controls using the standardized instructions.
+5. Allow the participant to complete all three conditions independently.
+6. Collect the required in-game questionnaire responses.
+7. Conduct the post-game interview.
+8. Verify that the results have been saved and submitted.
+
+Researchers should avoid influencing participant responses and document any assistance or technical problems.
+
+## 8. Post-Game Interview Questions
+
+The following five questions are asked after participants complete the entire simulation:
+
+1. Was there a moment when the house felt like too much? What was happening?
+2. Was there a moment when you wished the house had told you sooner, or more clearly?
+3. Why did you switch on the devices you chose and leave others off?
+4. Was anything confusing about the alerts or the reply keys?
+5. Did you ever press 'I'm fine' just to make a message go away? In which home, and why?
+
+Responses should be recorded accurately without suggesting answers or changing their original meaning.
+
+## 9. Data Collection and Management
+
+The simulation generates four CSV files per participant:
+
+- `PA1_events.csv`
+- `PA1_incidents.csv`
+- `PA1_ratings.csv`
+- `PA1_days.csv`
+
+Interview responses are recorded separately using the same participant ID, for example `PA1_interview.txt`.
+
+Results are uploaded to the team's Google Drive, with local backups retained where necessary.
+
+Maria is responsible for collecting, organizing and validating the data before handing it over to Yousef and Victor for analysis.
+
+Pilot and final evaluation datasets will remain separate.
+
+## 10. Consent and Data Privacy
+
+- Participation must be voluntary and based on informed consent.
+- Participants may withdraw from the study.
+- Participant IDs must be used instead of real names.
+- Raw participant data must be stored securely.
+- Identifiable participant information must not be published on GitHub.
+
+## 11. Final Evaluation Status
+
+- [x] Experimental conditions implemented.
+- [x] Automatic data collection implemented.
+- [x] Pilot evaluation completed.
+- [x] Standardized testing protocol prepared.
+- [x] Participant allocation and condition orders established.
+- [ ] Final questionnaires and interview protocol confirmed.
+- [ ] Prototype frozen for formal testing.
+- [ ] Final participant testing completed.
+- [ ] Data consolidated and validated.
+- [ ] Quantitative and qualitative analysis completed.
+- [ ] Final findings and limitations documented.
+
+## 12. Final Evaluation Results
+
+To be completed following participant testing and analysis.
 
 ---
 
@@ -173,3 +247,7 @@ To be completed following participant testing.
 
 - [Issue #6 — Evaluation standards review](https://github.com/zeyadzido1-alt/HCI_GP_AB1/issues/6)
 - [Issue #10 — Prepare user testing protocol](https://github.com/zeyadzido1-alt/HCI_GP_AB1/issues/10)
+- [Issue #13 — Finalize questionnaires and freeze prototype](https://github.com/zeyadzido1-alt/HCI_GP_AB1/issues/13)
+- [Issue #14 — Conduct final participant evaluation](https://github.com/zeyadzido1-alt/HCI_GP_AB1/issues/14)
+- [Issue #15 — Consolidate and validate participant data](https://github.com/zeyadzido1-alt/HCI_GP_AB1/issues/15)
+- [Issue #16 — Data analysis and visualization](https://github.com/zeyadzido1-alt/HCI_GP_AB1/issues/16)
