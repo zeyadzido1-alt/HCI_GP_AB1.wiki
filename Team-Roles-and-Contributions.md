@@ -1,47 +1,67 @@
 
 # Team Roles and Contributions
 
-## 1. Team Members and Responsibilities
+## 1. Original Team Roles
 
 | Member | Role | Responsibilities |
 |---|---|---|
-| Zeyad | Project Manager; Documentation Co-Lead | Coordinate project development, manage deadlines, organize meetings, maintain GitHub Issues and Project Board, oversee documentation and contribute to presentations and the final report. |
-| Yousef | Research Lead; Documentation Co-Lead | Research academic literature and existing smart-home systems, define realistic household incidents and sensor requirements, support user research and contribute to documentation and the final report. |
-| Victor | Design Lead; Implementation Co-Lead | Design the apartment environment, incident visuals, severity-based alerts and monitoring interfaces. Collaborate on prototype implementation and usability improvements. |
-| Maria | Implementation Co-Lead | Develop simulation logic, automated daily routines, randomized incidents, simulated sensor behaviour, notifications and automatic interaction logging. |
-| Patrick | Evaluation Lead | Develop the evaluation methodology, participant instructions, consent materials, questionnaires and evaluation metrics. Coordinate participant testing and results analysis. |
+| Zeyad | Project Manager; Documentation Co-Lead | Project coordination, deadlines, meetings, GitHub management, documentation and presentations. |
+| Yousef | Research Lead; Documentation Co-Lead | Literature review, existing smart-home systems, household incidents, sensor requirements and documentation. |
+| Victor | Design Lead; Implementation Co-Lead | Apartment design, incident visuals, alert interfaces and prototype implementation. |
+| Maria | Implementation Co-Lead | Simulation logic, household incidents, monitoring functionality and interaction logging. |
+| Patrick | Evaluation Lead | Evaluation methodology, participant instructions, questionnaires and evaluation metrics. |
 
-## 2. Current Task Allocation
+## 2. Final-Phase Responsibilities
 
-**Last updated: 24 November 2026**
+**Last updated: 7 December 2026**
 
-| Member | Current Task | GitHub Issue |
+Following the development of the core prototype, responsibilities were redistributed to focus on the final evaluation and deliverables.
+
+| Member | Role | Responsibilities |
 |---|---|---|
-| Zeyad | Coordinate milestones and documentation. | #11 |
-| Yousef | Finalize incident definitions and research. | #9 |
-| Victor | Design incident visuals and alerts. | #8 |
-| Maria | Implement the automated daily routine. | #7 |
-| Victor and Maria | Review evaluation standards and implementation requirements. | #6 |
-| Patrick | Prepare the user testing protocol. | #10 |
+| Zeyad | Presentation Lead, Project Management & Quality Control | Prepare the final presentation, coordinate deadlines and review final deliverables. |
+| Yousef | Data Analysis Lead | Analyse quantitative and qualitative results, produce statistics and interpret findings. |
+| Victor | Data Analysis Support | Support statistical analysis, visualizations and comparisons between conditions. |
+| Maria | Data Management & Technical Support | Collect, organize and clean participant data, verify uploads and resolve technical issues. |
+| Patrick | Final Report Lead | Coordinate and write the final report, including methodology, findings, literature connections and limitations. |
 
-For live task statuses and subsequent assignments, refer to the [GitHub Project Board](https://github.com/users/zeyadzido1-alt/projects/1).
+These responsibilities apply to the final project phase and do not replace the original development roles.
 
-## 3. Collaboration
+## 3. Participant Testing Allocation
 
-Although each member has a designated role, all five members are expected to contribute to the overall project.
+All five members are responsible for testing seven participants using the agreed testing protocol.
 
-- Research findings should inform design and implementation decisions.
-- Design and implementation leads should coordinate closely to ensure consistency between visual and functional requirements.
-- Evaluation requirements should inform prototype development before participant testing begins.
-- All members should contribute to the final report, presentations and project review.
-- Any blockers or delays should be communicated to the group as early as possible.
+| Member | Participant IDs |
+|---|---|
+| Patrick | PA1–PA7 |
+| Zeyad | PB1–PB7 |
+| Maria | PC1–PC7 |
+| Victor | PD1–PD7 |
+| Yousef | PE1–PE7 |
 
-## 4. Individual Contribution Tracking
+All participant data must be submitted to Maria for consolidation.
+
+## 4. Current Task Allocation
+
+| Task | Responsible Member(s) | GitHub Issue |
+|---|---|---|
+| Finalize questionnaires and freeze prototype | Patrick and Maria | #13 |
+| Conduct participant evaluation | All members | #14 |
+| Consolidate and validate participant data | Maria | #15 |
+| Data analysis and visualization | Yousef and Victor | #16 |
+| Final report | Patrick | #17 |
+| Final presentation | Zeyad | #18 |
+| Final project review and submission | Zeyad | #19 |
+
+For live task statuses, refer to the [GitHub Project Board](https://github.com/users/zeyadzido1-alt/projects/1).
+
+## 5. Collaboration and Contribution Tracking
+
+All members are expected to contribute to the final deliverables, regardless of their assigned roles.
 
 Individual contributions are documented through:
 
-- Assigned GitHub Issues.
-- Git commits and pull requests.
+- GitHub Issues, commits and pull requests.
 - Weekly progress records.
 - Research, design and evaluation documentation.
 - Meeting notes and recorded decisions.
@@ -49,17 +69,4 @@ Individual contributions are documented through:
 
 Each member is responsible for updating their own entry in the [[Weekly Progress Logs]] and providing supporting evidence where possible.
 
-## 5. Final Deliverables
-
-| Deliverable | Primary Responsibility |
-|---|---|
-| Project coordination and documentation | Zeyad |
-| Background research and requirements | Yousef |
-| Visual design and user interface | Victor |
-| Functional prototype and simulation logic | Maria and Victor |
-| Participant evaluation and results analysis | Patrick |
-| Final report | All members |
-| Final presentation | All members |
-| Final submission and repository review | Zeyad, with support from all members |
-
-Primary responsibility indicates ownership and coordination, rather than exclusive responsibility for a deliverable.
+Primary responsibility indicates ownership and coordination rather than exclusive responsibility for a deliverable.
