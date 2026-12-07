@@ -1,7 +1,5 @@
 
-This page records our group's weekly progress, individual contributions, decisions, challenges and upcoming tasks throughout the HCI project.
-
-This page documents weekly project progress, individual contributions, challenges and upcoming tasks. Each member is responsible for updating their own contribution and providing supporting evidence where possible.
+This page records the group's weekly progress, individual contributions, decisions, challenges and upcoming tasks. Each member is responsible for updating their individual contributions and providing supporting evidence where possible.
 
 ---
 
@@ -53,8 +51,8 @@ This page documents weekly project progress, individual contributions, challenge
 |---|---|---|---|
 | Zeyad | Coordinated project planning, discussed lecturer feedback, revised the prototype scope and updated GitHub documentation and tasks. | | Finalizing household incidents and their implementation. |
 | Yousef | | | |
-| Victor | | | |Contributed to finished prototype with basic movements.
-| Maria | | | |Contributed to finished prototype with basic movements.
+| Victor | Contributed to finished prototype with basic movements. | | |
+| Maria | Contributed to finished prototype with basic movements. | | |
 | Patrick | Documented initial prototype evaluation requirements in the Wiki. | [User Evaluation](https://github.com/zeyadzido1-alt/HCI_GP_AB1/wiki/User-Evaluation) | |
 
 ### Challenges and Open Questions
@@ -85,13 +83,13 @@ This page documents weekly project progress, individual contributions, challenge
 |---|---|---|---|
 | Zeyad | Configured GitHub Pages, resolved deployment issues, prepared presentation materials and delivered the group presentation. | [Live Prototype](https://zeyadzido1-alt.github.io/HCI_GP_AB1/) | The six-minute presentation limit restricted the amount of work that could be demonstrated. |
 | Yousef | | | |
-| Victor | | | |Worked on perfecting the game.js locally, didn't push to remote repository.
-| Maria | | | |Worked on perfecting the svgs and collisions locally, didn't push to remote repository.
+| Victor | Worked on perfecting the game.js locally. | | Didn't push to remote repository. |
+| Maria | Worked on perfecting the SVGs and collisions locally. | | Didn't push to remote repository. |
 | Patrick | | | |
 
 ### Presentation and Progress Review
 
-The initial prototype established the technical and visual foundation of the project. The next development phase will focus on transitioning from a manually controlled apartment simulation to an automated smart-home monitoring system suitable for user evaluation.
+The initial prototype established the technical and visual foundation of the project. At this stage, the proposed next development phase focused on transitioning towards an automated smart-home monitoring system suitable for user evaluation.
 
 ### Challenges and Open Questions
 
@@ -107,24 +105,24 @@ The initial prototype established the technical and visual foundation of the pro
 
 ### Weekly Objective
 
-Progress towards a functional smart-home monitoring prototype and prepare the requirements for participant evaluation.
+Progress towards a functional smart-home monitoring prototype and prepare for participant evaluation.
 
-### Work Completed So Far
+### Work Completed
 
 - Reviewed the progress of the initial prototype.
 - Created and assigned GitHub issues #6–#11.
 - Confirmed completion of the initial five GitHub issues.
 - Updated the Project Board with the next development tasks.
-- Created the Design and Prototyping Wiki page.
-- Created the Meeting Notes and Decisions Wiki page.
-- Updated the weekly progress documentation.
+- Expanded the Wiki and project documentation.
+- Progressed development of the monitoring system, household incidents and alert interfaces.
+- Prepared the prototype for preliminary participant testing.
 
 ### Assigned Tasks
 
 | Member | Task | GitHub Issue |
 |---|---|---|
 | Victor and Maria | Review evaluation standards and implementation requirements. | #6 |
-| Maria | Implement automated daily routine. | #7 |
+| Maria | Implement automated daily routine (original planned approach). | #7 |
 | Victor | Design incident visuals and alerts. | #8 |
 | Yousef | Finalize incident definitions and research. | #9 |
 | Patrick | Prepare user testing protocol. | #10 |
@@ -134,18 +132,17 @@ Progress towards a functional smart-home monitoring prototype and prepare the re
 
 | Member | Work Completed | Evidence / GitHub Links | Challenges / Blockers |
 |---|---|---|---|
-| Zeyad | Created and assigned new GitHub issues, reviewed project progress and updated Wiki documentation. | | |
+| Zeyad | Created and assigned new GitHub issues, reviewed project progress and updated Wiki documentation. | [Project Board](https://github.com/users/zeyadzido1-alt/projects/1) | |
 | Yousef | | | |
 | Victor | | | |
 | Maria | | | |
 | Patrick | | | |
 
-### Proposed Upcoming Milestones
+### Design Development
 
-- 29 November: Complete core simulation improvements.
-- 6 December: Complete an evaluation-ready prototype.
-- 13 December: Complete participant testing and initial analysis.
-- 17 December: Finalize the report, code and documentation.
+The prototype evolved towards an interactive simulation in which participants control the resident and experience different smart-home monitoring interfaces directly.
+
+This approach allows participants to experience household tasks, interruptions, alerts and monitoring decisions rather than observing an entirely automated resident.
 
 ---
 
@@ -153,17 +150,39 @@ Progress towards a functional smart-home monitoring prototype and prepare the re
 
 ### Weekly Objective
 
-Complete the core monitoring functionality and prepare the prototype for user evaluation.
+Complete the core prototype, conduct preliminary testing and prepare for the final participant evaluation.
 
 ### Work Completed
 
-- 
+- Completed the core implementation of the three experimental conditions:
+  - Home A — Standard.
+  - Home B — Calm.
+  - Home C — Custom.
+- Integrated household incidents, monitoring devices, severity-based alerts and participant response options.
+- Implemented participant-controlled daily tasks and customizable monitoring.
+- Established automatic interaction logging, questionnaires and CSV result generation.
+- Conducted preliminary testing with six participants across all three conditions.
+- Reviewed preliminary quantitative and qualitative results.
+- Delivered the third project presentation on 1 December.
+- Connected the evaluation to relevant HCI concepts, including visual saliency, multitasking and triangulation.
+- Prepared the standardized final participant testing protocol.
+- Established participant naming conventions and condition-order allocation.
+- Agreed on a target of 30–35 participants for the final evaluation.
+- Allocated temporary responsibilities for the final project phase.
+
+### Preliminary Evaluation
+
+The pilot evaluation involved six participants completing all three experimental conditions, resulting in 18 simulated days.
+
+Initial findings suggested differences in perceived usability, interruption and monitoring preferences between the three homes.
+
+These findings are preliminary and will be investigated further through the larger participant evaluation. Pilot and final evaluation datasets will be maintained separately.
 
 ### Individual Contributions
 
 | Member | Work Completed | Evidence / GitHub Links | Challenges / Blockers |
 |---|---|---|---|
-| Zeyad | | | |
+| Zeyad | Prepared presentation materials and speaker notes, coordinated evaluation planning, established the standardized testing protocol and allocated final-phase responsibilities. | [Project Board](https://github.com/users/zeyadzido1-alt/projects/1) | Coordinating consistent testing across all group members. |
 | Yousef | | | |
 | Victor | | | |
 | Maria | | | |
@@ -171,7 +190,11 @@ Complete the core monitoring functionality and prepare the prototype for user ev
 
 ### Challenges and Next Steps
 
-- 
+- Confirm the final questionnaire requirements before formal testing.
+- Freeze the prototype to ensure consistent experimental conditions.
+- Ensure all researchers follow the same testing procedure.
+- Verify participant data collection and upload functionality.
+- Maintain consistent participant IDs and interview records.
 
 ---
 
@@ -179,25 +202,59 @@ Complete the core monitoring functionality and prepare the prototype for user ev
 
 ### Weekly Objective
 
-Conduct participant evaluations, analyse results and address usability issues.
+Conduct the final participant evaluation, consolidate the collected data and analyse the results.
 
 ### Work Completed
 
-- 
+- Reviewed and updated the status of existing GitHub issues.
+- Created issues covering the final evaluation, data management, analysis, report, presentation and submission.
+- Updated project documentation to reflect the final project phase.
+
+Further progress will be recorded throughout the week.
+
+### Planned Participant Evaluation
+
+Each group member is responsible for testing seven participants using the standardized evaluation protocol.
+
+| Researcher | Participant IDs | Target |
+|---|---|---|
+| Patrick | PA1–PA7 | 7 |
+| Zeyad | PB1–PB7 | 7 |
+| Maria | PC1–PC7 | 7 |
+| Victor | PD1–PD7 | 7 |
+| Yousef | PE1–PE7 | 7 |
+| Total | | 35 |
+
+### Final-Phase Responsibilities
+
+| Member | Responsibility |
+|---|---|
+| Zeyad | Presentation lead, project management and quality control. |
+| Yousef | Data analysis lead. |
+| Victor | Data analysis support and visualization. |
+| Maria | Data management and technical support. |
+| Patrick | Final report lead. |
+
+All members remain responsible for participant testing and contributing to the final deliverables.
 
 ### Individual Contributions
 
 | Member | Work Completed | Evidence / GitHub Links | Challenges / Blockers |
 |---|---|---|---|
-| Zeyad | | | |
+| Zeyad | Updated GitHub issues, Project Board and weekly documentation for the final project phase. | [Project Board](https://github.com/users/zeyadzido1-alt/projects/1) | |
 | Yousef | | | |
 | Victor | | | |
 | Maria | | | |
 | Patrick | | | |
 
-### Challenges and Next Steps
+### Planned Milestones
 
-- 
+- 7 December: Confirm questionnaires and freeze the prototype before formal testing.
+- 7–9 December: Conduct final participant testing.
+- 9 December: Physical group meeting following the Software Design lecture.
+- 10 December: Consolidate and validate participant data (proposed internal deadline).
+- 12 December: Complete initial data analysis and visualizations (proposed internal deadline).
+- Continue preparing the final report and presentation.
 
 ---
 
@@ -207,9 +264,16 @@ Conduct participant evaluations, analyse results and address usability issues.
 
 Complete the final presentation, report, implementation and submission requirements.
 
+### Planned Milestones
+
+- 14 December: Finalize presentation slides and speaker preparation.
+- 15 December: Deliver the final presentation.
+- 17 December: Internal deadline for the final report, code and documentation.
+- 18 December: Final submission, subject to confirmation of the official Moodle deadline.
+
 ### Work Completed
 
-- 
+To be updated throughout the week.
 
 ### Individual Contributions
 
