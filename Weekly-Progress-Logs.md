@@ -136,7 +136,7 @@ Progress towards a functional smart-home monitoring prototype and prepare for pa
 | Yousef | | | |
 | Victor | | | |
 | Maria | | | |
-| Patrick | | | |
+| Patrick | Prepared the user evaluation plan and the design parameters for the simulation: the resident's routine, incidents and their timings, alert rules for each condition, the Condition C intrusiveness rating, the rating questions and the automatic logging spec. Started the testing protocol. | [User Evaluation](https://github.com/zeyadzido1-alt/HCI_GP_AB1/wiki/User-Evaluation), #10 | The participant role changed from carer to older adult mid-week, so the scenarios had to be rewritten. |
 
 ### Design Development
 
@@ -186,7 +186,7 @@ These findings are preliminary and will be investigated further through the larg
 | Yousef | | | |
 | Victor | | | |
 | Maria | | | |
-| Patrick | | | |
+| Patrick | Polished the designs and the evaluation: specified the consequence changes (heart condition intro, missed-pill health event, inactivity check-in, skipped-task consequences), reviewed the prototype code against the spec and reported remaining bugs, and prepared the participant testing guide. | [User Evaluation](https://github.com/zeyadzido1-alt/HCI_GP_AB1/wiki/User-Evaluation) | Little time to align the build with the evaluation spec before testing. |
 
 ### Challenges and Next Steps
 
@@ -245,7 +245,7 @@ All members remain responsible for participant testing and contributing to the f
 | Yousef | | | |
 | Victor | | | |
 | Maria | | | |
-| Patrick | | | |
+| Patrick | Tested users and gathered data: ran 5 participant sessions (PA1, PA2, PA3, PA5, PA7) and collected their logs in the team Drive. | [User Evaluation](https://github.com/zeyadzido1-alt/HCI_GP_AB1/wiki/User-Evaluation) | PA4 and PA6 could not be run in time. |
 
 ### Planned Milestones
 
@@ -283,7 +283,7 @@ To be updated throughout the week.
 | Yousef | | | |
 | Victor | | | |
 | Maria | | | |
-| Patrick | | | |
+| Patrick | Wrapped up the documentation of all test data: SUS scores, comparison charts for Homes A, B and C, the best/worst summary and the interview summary. | [User Evaluation](https://github.com/zeyadzido1-alt/HCI_GP_AB1/wiki/User-Evaluation) | Unbalanced condition orders and SUS asked only after Home C limit the comparison. |
 
 ### Final Review
 
