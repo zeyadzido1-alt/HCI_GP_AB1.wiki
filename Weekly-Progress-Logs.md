@@ -283,13 +283,13 @@ To be updated throughout the week.
 | Yousef | | | |
 | Victor | | | |
 | Maria | | | |
-| Patrick | Wrapped up the documentation of all test data: SUS scores, comparison charts for Homes A, B and C, the best/worst summary and the interview summary. | [User Evaluation](https://github.com/zeyadzido1-alt/HCI_GP_AB1/wiki/User-Evaluation) | Unbalanced condition orders and SUS asked only after Home C limit the comparison. |
+| Patrick | Wrapped up the documentation of all test data: SUS scores, comparison charts for Homes A, B and C, the best/worst summary and the interview summary. Wrote the final report (#17) from the 23-session analysis and added the final evaluation results to the wiki. | [Final Report](https://github.com/zeyadzido1-alt/HCI_GP_AB1/wiki/Final-Report), [User Evaluation](https://github.com/zeyadzido1-alt/HCI_GP_AB1/wiki/User-Evaluation#12-final-evaluation-results), [Issue #17](https://github.com/zeyadzido1-alt/HCI_GP_AB1/issues/17) | Unbalanced condition orders and SUS asked only after Home C limit the comparison; references still to be reviewed with the group. |
 
 ### Final Review
 
 - [ ] Final prototype tested.
-- [ ] Evaluation results documented.
-- [ ] Final report completed.
+- [x] Evaluation results documented.
+- [x] Final report completed.
 - [ ] Final presentation completed.
 - [ ] Individual contributions documented.
 - [ ] GitHub repository and Wiki updated.
