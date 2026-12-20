@@ -230,16 +230,90 @@ Pilot and final evaluation datasets will remain separate.
 - [x] Pilot evaluation completed.
 - [x] Standardized testing protocol prepared.
 - [x] Participant allocation and condition orders established.
-- [ ] Final questionnaires and interview protocol confirmed.
-- [ ] Prototype frozen for formal testing.
-- [ ] Final participant testing completed.
-- [ ] Data consolidated and validated.
-- [ ] Quantitative and qualitative analysis completed.
-- [ ] Final findings and limitations documented.
+- [x] Final questionnaires and interview protocol confirmed.
+- [x] Prototype frozen for formal testing.
+- [x] Final participant testing completed.
+- [x] Data consolidated and validated.
+- [x] Quantitative and qualitative analysis completed.
+- [x] Final findings and limitations documented.
 
 ## 12. Final Evaluation Results
 
-To be completed following participant testing and analysis.
+**Data:** 23 complete participant sessions (69 simulated days, 551 incident records). Full analyses: *Quiet Care Quantitative Analysis* and *Quiet Care Qualitative Analysis* (15 December 2026). The full write-up is on the [[Final Report]] page.
+
+**Summary.** Home C (customisable) gave the least interruption and the highest reply accuracy. Home B (calm cues) had the fewest unmet needs and hospital visits. Home A (standard alarms) produced the fastest replies to serious events, but also the most false alarms and "I'm fine" dismissals while the resident was hurt.
+
+### 12.1 Results by home
+
+Medians per participant. p-values are exploratory and not corrected for multiple tests (Friedman across homes; Wilcoxon for pairs).
+
+| Measure | A Standard alarms | B Calm cues | C Custom | Friedman p | A vs B p | B vs C p |
+|---|---|---|---|---|---|---|
+| Forgotten tasks handled (%) | 0 | 100 | 100 | .002 | .006 | .076 |
+| Reply matched the situation (%) | 42.9 | 71.4 | 80 | <.001 | .009 | .45 |
+| Serious-event response time (s) | 2.0 | 3.3 | 2.75 | <.001 | <.001 | .52 |
+| Felt interrupted (1–5) | 4 | 3 | 2 | .002 | .007 | .51 |
+| Felt watched (1–5) | 4 | 3 | 2 | .079 | .026 | .41 |
+| Trust (1–5) | 3 | 3 | 3 | .47 | .14 | .37 |
+| Alerts were clear (1–5) | 4 | 3 | 4 | .67 | .38 | .66 |
+| Alerts per day | 7 | 7 | 5 | <.001 | .60 | <.001 |
+| False alarms per day | 2 | 1 | 1 | .015 | .006 | .36 |
+
+| Totals (23 sessions) | A | B | C |
+|---|---|---|---|
+| False alarms | 42 | 25 | 20 |
+| "I'm fine" while hurt | 21 | 13 | 6 |
+| Needs nobody met | 24 | 13 | 29 |
+| Hospital visits | 13 | 7 | 12 |
+| Deaths | 0 | 0 | 2 |
+
+### 12.2 Usability (SUS)
+
+SUS was asked once per participant, after Home C.
+
+| Mean | Median | SD | Range | Above 50 | 68 or more |
+|---|---|---|---|---|---|
+| **56.85** | 60 | 19.54 | 15–90 | 15 of 23 | 6 of 23 |
+
+Mean SUS was 72 when Home C came first (n = 5), 66.25 when second (n = 6) and 45.83 when last (n = 12), so fatigue may lower the score.
+
+### 12.3 Home C: chosen monitoring
+
+- Median intrusiveness 14 of 28 (range 0–28); 17 chose gentle alerts, 6 loud.
+- Less monitoring was associated with more unmet needs (Spearman rho = −0.58, p = .004). No clear relation with trust or feeling watched.
+- Both deaths happened with light setups (intrusiveness 4 and 9).
+
+### 12.4 Final choices
+
+| Question | A | B | C |
+|---|---|---|---|
+| Would live in it yourself | 1 | 12 | 10 |
+| For an older relative | 6 | 5 | 12 |
+| Most intrusive | 15 | 2 | 6 |
+| Best at communicating what matters | 3 | 8 | 12 |
+
+### 12.5 Interview findings
+
+Seven direct participant answers are the primary evidence; 16 third-person facilitator summaries are supplementary, because their provenance could not be confirmed.
+
+- **Too much:** Home A was named by 5 of 7 direct respondents (loud, frequent alerts); 3 also named B because of frequency, so frequency and volume are separate problems.
+- **Timing:** 4 of 7 raised medication timing; an on-time alert is not enough if the user cannot act in time.
+- **Device choice:** 6 of 7 chose devices to protect privacy, especially by leaving cameras off.
+- **Dismissals:** 5 of 7 pressed "I'm fine" to clear alerts, which supports alarm fatigue as an explanation.
+- **Supplementary notes** describe pressing reply keys when no prompt was shown.
+
+### 12.6 Against the targets
+
+| Target | Result |
+|---|---|
+| SUS above 50 | Met on average (56.85) |
+| Routine check-ins answered in under 30 s | Met for recorded responses (maximum 15 s); unanswered events excluded |
+| At most 1 false alarm per day | Not met in A (median 2); met in B and C (median 1) |
+| All falls lead to help | Not established: one missed in A; one with no cue and five unmet in C |
+
+**Limitations:** young adults role-playing older adults, simulated emergencies, small and unequal condition orders, many uncorrected tests, self-selected Home C devices, SUS only after C, and unverified provenance for some debrief notes.
+
+**Design implications (proposals, not tested):** severity-sensitive alerts, an always-visible independent way to get help, warnings for coverage gaps in the Home C setup, more time for medication tasks, and fewer alerts for normal resting or night-time movement; validate with representative older adults.
 
 ---
 
