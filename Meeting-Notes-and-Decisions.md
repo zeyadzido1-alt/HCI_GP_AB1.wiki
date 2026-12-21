@@ -1,139 +1,233 @@
 
-# Meeting Notes and Decisions
+# Weekly Progress Logs
 
 **Last updated:** 21 December 2026
 
-This page records the project's development decisions, group planning, lecturer feedback and final project milestones.
+This page records the group's weekly progress, individual contributions, decisions, challenges and final project milestones.
+
+Individual contributions are based on the existing weekly records, GitHub tasks and documented project deliverables. Where detailed individual records were not provided, contributions are not attributed to a specific week without supporting evidence.
 
 ## Week 1 — 2–8 November 2026
 
-### Initial Project Planning
+### Work Completed
 
-- Selected Project Brief #5 — Quiet Care.
-- Agreed on the smart-home simulation concept and initial research question.
-- Assigned individual team roles and responsibilities.
-- Established the GitHub repository, Wiki and Project Board.
-- Agreed to use simulated sensors rather than physical hardware.
+- Selected Project #5 — Quiet Care (Modified).
+- Established the initial project concept and research question.
+- Defined the four-room apartment and proposed daily routine.
+- Proposed household incidents, simulated sensors and severity-based alerts.
+- Assigned team roles and responsibilities.
+- Established the GitHub repository, Wiki, Issues and Project Board.
+
+### Individual Contributions
+
+| Member | Contribution |
+|---|---|
+| Zeyad | Coordinated project planning, documented the concept and organized GitHub |
+| Yousef | Assigned responsibility for background research and literature review |
+| Victor | Assigned responsibility for prototype design and interface development |
+| Maria | Assigned responsibility for prototype implementation |
+| Patrick | Assigned responsibility for evaluation planning and methodology |
+
+### Challenges and Open Questions
+
+- Finalizing household incidents and appropriate responses.
+- Determining the target users and monitoring perspective.
+- Defining the evaluation methodology.
+- Confirming the modified project scope with the lecturer.
+
+---
 
 ## Week 2 — 9–15 November 2026
 
-### Lecturer Feedback and Revised Scope
+### Work Completed
 
-Following positive lecturer feedback, the group decided to prioritize the apartment simulation.
+- Received positive lecturer feedback on the proposed project.
+- Revised the implementation scope to prioritize the apartment simulation.
+- Temporarily deferred the caregiver monitoring dashboard.
+- Researched existing monitoring systems and household incidents.
+- Developed the initial apartment layout and simulation functionality.
+- Updated GitHub issues to reflect the revised scope.
+- Established initial prototype evaluation requirements.
 
-### Key Decisions
+### Individual Contributions
 
-- Temporarily defer the caregiver monitoring dashboard.
-- Focus on developing a functional four-room apartment.
-- Use HTML, CSS, JavaScript and SVG graphics.
-- Research realistic household incidents and potential sensors.
-- Prepare an interactive prototype for the second presentation.
+| Member | Contribution |
+|---|---|
+| Zeyad | Coordinated project planning, reviewed lecturer feedback, revised the prototype scope and updated GitHub documentation |
+| Yousef | Research responsibilities continued; detailed weekly entry not recorded |
+| Victor | Contributed to the initial functional prototype and basic movement |
+| Maria | Contributed to the initial functional prototype and basic movement |
+| Patrick | Documented initial prototype evaluation requirements in the Wiki |
+
+### Challenges and Open Questions
+
+- Establishing a realistic prototype scope.
+- Determining the animation and character movement approach.
+- Selecting household incidents.
+- Establishing simulation timing and event generation.
+
+---
 
 ## Week 3 — 16–22 November 2026
 
-### Prototype Presentation and Progress Review
+### Work Completed
 
-- Completed the initial interactive apartment prototype.
-- Published the simulation through GitHub Pages.
-- Prepared and delivered the second project presentation on 17 November.
-- Reviewed the remaining development and evaluation requirements.
+- Completed the first interactive apartment prototype.
+- Implemented a four-room apartment using HTML, CSS, JavaScript and SVG graphics.
+- Implemented character movement, collision detection, sleeping interactions and day–night cycles.
+- Continued background research into monitoring systems and safety incidents.
+- Deployed the working prototype through GitHub Pages.
+- Prepared presentation slides and supporting speaker notes.
+- Delivered the second project presentation on 17 November.
+- Identified development priorities for the next prototype iteration.
 
-### Key Decisions
+### Individual Contributions
 
-- Explore an automated daily routine as the next development approach.
-- Introduce household incidents and severity-based alerts.
-- Prioritize functionality relevant to the research question.
-- Allocate sufficient time for participant testing and evaluation.
+| Member | Contribution |
+|---|---|
+| Zeyad | Configured GitHub Pages, resolved deployment issues, prepared presentation materials and delivered the group presentation |
+| Yousef | Detailed weekly entry not recorded |
+| Victor | Worked on improving game.js locally |
+| Maria | Worked on improving SVG graphics and collision detection locally |
+| Patrick | Detailed weekly entry not recorded |
+
+### Challenges and Open Questions
+
+- Developing the resident's daily routine.
+- Integrating household incidents and simulated sensors.
+- Developing severity-based alerts and response options.
+- Ensuring alignment with the research question.
+- Managing development time while allowing sufficient time for evaluation.
+
+The six-minute presentation limit restricted the amount of functionality that could be demonstrated.
+
+---
 
 ## Week 4 — 23–29 November 2026
 
-### Development Planning
+### Weekly Objective
 
-New GitHub issues were created to organize the next development phase.
+Progress towards an evaluation-ready smart-home monitoring prototype.
 
-| Action | Responsible Member | Issue |
+### Work Completed
+
+- Reviewed the progress of the initial prototype.
+- Created and assigned GitHub issues #6–#11.
+- Confirmed completion of the initial five GitHub issues.
+- Updated the Project Board and Wiki.
+- Progressed implementation of monitoring functionality and household incidents.
+- Prepared for preliminary participant testing.
+
+### Assigned Tasks
+
+| Member | Task | GitHub Issue |
 |---|---|---|
-| Review evaluation standards | Victor and Maria | #6 |
-| Implement automated daily routine | Maria | #7 |
-| Design incident visuals and alerts | Victor | #8 |
-| Finalize incident definitions | Yousef | #9 |
-| Prepare user testing protocol | Patrick | #10 |
-| Coordinate milestones and documentation | Zeyad | #11 |
+| Victor and Maria | Review evaluation standards and implementation requirements | #6 |
+| Maria | Implement daily routine functionality | #7 |
+| Victor | Design incident visuals and alerts | #8 |
+| Yousef | Finalize incident definitions and research | #9 |
+| Patrick | Prepare user testing protocol | #10 |
+| Zeyad | Coordinate milestones and documentation | #11 |
 
-### Proposed Internal Milestones
+### Individual Contributions
 
-- 29 November: Complete core simulation improvements.
-- 6 December: Complete the evaluation-ready prototype.
-- 13 December: Complete user testing and initial analysis.
-- 17 December: Finalize report, code and documentation.
+| Member | Contribution |
+|---|---|
+| Zeyad | Created and assigned new issues, reviewed progress and updated Wiki documentation |
+| Yousef | Assigned incident research and definition tasks under Issue #9 |
+| Victor | Assigned incident visuals and alert design under Issue #8 |
+| Maria | Assigned daily routine implementation under Issue #7 |
+| Patrick | Prepared the evaluation plan, resident routine, incident timings, alert rules, intrusiveness rating, questionnaire requirements and logging specification |
 
-These were the proposed milestones at this stage of development.
+### Design Development
+
+The prototype evolved towards an interactive simulation in which participants control the resident and experience different monitoring interfaces directly.
+
+The change from carer-centred evaluation to resident-centred evaluation required revisions to the testing scenarios.
+
+---
 
 ## Week 5 — 30 November–6 December 2026
 
-### Prototype and Evaluation Decisions
+### Weekly Objective
 
-- Retain participant-controlled movement and daily tasks rather than a fully automated resident.
-- Evaluate three monitoring conditions: Standard, Calm and Custom.
-- Use interaction logs, questionnaires and interviews to evaluate the system.
-- Use the preliminary evaluation findings to inform final testing.
-- Maintain separate datasets for preliminary and final evaluations.
+Complete the core prototype, conduct preliminary testing and prepare the final participant evaluation.
 
-### Third Presentation — 1 December
+### Work Completed
 
-The third presentation demonstrated the developed prototype, preliminary evaluation findings and connections to relevant HCI theory.
+- Completed the core implementation of Homes A, B and C.
+- Integrated household incidents, monitoring devices and severity-based alerts.
+- Implemented participant response options and customizable monitoring.
+- Established automatic interaction logging, questionnaires and CSV result generation.
+- Conducted preliminary testing with six participants.
+- Reviewed preliminary quantitative and qualitative results.
+- Delivered the third project presentation on 1 December.
+- Connected the preliminary evaluation to relevant HCI concepts.
+- Prepared the standardized testing protocol.
+- Established participant naming conventions and condition-order allocations.
+- Agreed on the original recruitment target of 35 participants.
+- Allocated responsibilities for the final evaluation phase.
 
-The preliminary evaluation involved six participants, producing 18 simulated days and 126 incident records.
+### Preliminary Evaluation
 
-### Final Evaluation Planning — 6 December
+The pilot evaluation involved six participants and produced 18 simulated days and 126 incident records.
 
-- Establish an original recruitment target of 35 participants, with seven allocated to each group member.
-- Follow a standardized testing protocol across all researchers.
-- Use consistent participant IDs and allocated condition orders.
-- Ask the same five post-game interview questions.
-- Centralize participant data through Maria.
-- Confirm the final questionnaire requirements before freezing the prototype.
+The findings suggested differences in usability, interruption and monitoring preferences between the three homes.
 
-### Final-Phase Responsibilities
+The results informed improvements to the prototype and final evaluation methodology.
 
-| Member | Responsibility |
+### Individual Contributions
+
+| Member | Contribution |
 |---|---|
-| Zeyad | Presentation lead, project management and quality control |
-| Yousef | Research and assigned data analysis responsibilities |
-| Victor | Data analysis support |
-| Maria | Data management and technical support |
-| Patrick | Evaluation and final report lead |
+| Zeyad | Prepared presentation materials and speaker notes, coordinated evaluation planning, established the standardized testing protocol and allocated final-phase responsibilities |
+| Yousef | Research and incident specification responsibilities continued; detailed weekly entry not recorded |
+| Victor | Design and implementation responsibilities continued; detailed weekly entry not recorded |
+| Maria | Implementation and data collection responsibilities continued; detailed weekly entry not recorded |
+| Patrick | Specified consequence changes, medication and inactivity events, reviewed the prototype against the evaluation specification, reported remaining issues and prepared the participant testing guide |
 
-All members remained responsible for participant testing and contributing to the final deliverables.
+### Challenges and Next Steps
+
+- Confirm final questionnaire requirements.
+- Freeze the prototype before formal testing.
+- Ensure consistent participant testing procedures.
+- Verify participant data collection.
+- Maintain consistent participant IDs and interview records.
+
+---
 
 ## Week 6 — 7–13 December 2026
 
-### Updated Project Planning — 7 December
+### Weekly Objective
 
-- Reviewed existing GitHub issues and their completion status.
-- Created final-phase issues #13–#19.
-- Updated project documentation to reflect the remaining deliverables.
-- Coordinated preparation for final participant testing.
+Conduct the final participant evaluation, consolidate the collected data and prepare for analysis.
 
-### Planned Group Meeting — 9 December
+### Work Completed
 
-**Proposed location:** University, following the Software Design lecture.
+- Reviewed and updated existing GitHub issues.
+- Created issues covering final evaluation, data management, analysis, report preparation, presentation and submission.
+- Updated the project documentation.
+- Confirmed the final testing protocol and prototype configuration.
+- Conducted the final participant testing.
+- Collected participant CSV exports and interview responses.
+- Progressed participant data consolidation and validation.
 
-**Planned agenda:**
+### Original Participant Allocation
 
-- Review participant testing progress.
-- Identify missing data and technical issues.
-- Confirm data analysis responsibilities.
-- Coordinate the final report and presentation.
-- Review remaining deadlines and deliverables.
+| Researcher | Participant IDs | Original Target |
+|---|---|---:|
+| Patrick | PA1–PA7 | 7 |
+| Zeyad | PB1–PB7 | 7 |
+| Maria | PC1–PC7 | 7 |
+| Victor | PD1–PD7 | 7 |
+| Yousef | PE1–PE7 | 7 |
+| Total | | 35 |
 
-This entry records the original meeting plan. Separate confirmed minutes and attendance records were not added to the project documentation.
+The original recruitment allocation represents the planned target rather than the completed dataset.
 
-### Final Evaluation Progress
+### Final Evaluation Dataset
 
-The final participant evaluation was conducted using the standardized testing protocol.
-
-The finalized dataset subsequently contained:
+The finalized evaluation dataset contained:
 
 - 24 identifiable participant sessions.
 - 23 complete participant sessions.
@@ -141,84 +235,155 @@ The finalized dataset subsequently contained:
 - 551 incident records.
 - 10,732 recorded interaction events.
 
-Incomplete and superseded exports were excluded where appropriate.
+One incomplete session, PC4, was excluded from the main repeated-measures comparisons.
 
-One incomplete participant session, PC4, was excluded from the main paired quantitative comparisons.
+The original participation target was not reached, and the condition orders were not fully balanced.
+
+### Individual Contributions
+
+| Member | Contribution |
+|---|---|
+| Zeyad | Updated GitHub issues, the Project Board and weekly documentation; conducted participant testing and collected direct interview responses for PB1–PB7 |
+| Yousef | Contributed to participant testing and the final research and analysis phase |
+| Victor | Contributed to participant testing and the final analysis support phase |
+| Maria | Contributed to participant testing and coordinated data management and technical support |
+| Patrick | Conducted five participant sessions (PA1, PA2, PA3, PA5 and PA7) and collected their logs in the team Drive |
+
+Patrick's original weekly record indicates that PA4 and PA6 could not be tested in time.
+
+### Challenges
+
+- Recruitment below the original target.
+- Incomplete participant sessions.
+- Consistent data naming and validation.
+- Coordination of the final presentation and report.
+
+---
 
 ## Week 7 — 14–20 December 2026
 
-### Final Analysis and Presentation
+### Weekly Objective
 
-The completed quantitative and qualitative analyses were used to prepare the final presentation and report.
+Complete the final analysis, presentation, report and remaining project deliverables.
 
-The main project findings highlighted:
+### Work Completed
 
-- Faster but less accurate replies under standard alarms.
-- Favourable simulated safety outcomes under calm notifications.
-- Greater autonomy and lower perceived interruption under customizable monitoring.
-- Potential trade-offs between privacy and monitoring coverage.
+- Finalized the quantitative and qualitative evaluation findings.
+- Prepared comparison graphs and tables for Homes A, B and C.
+- Interpreted evaluation results using relevant HCI concepts.
+- Prepared limitations and future design recommendations.
+- Completed the final presentation and speaker notes.
+- Delivered the final project presentation.
+- Completed the final project report.
+- Reviewed the report and its formatting requirements.
+- Completed the recorded demonstration.
 
-The final presentation was completed and delivered.
+### Final Evaluation Findings
 
-### Final Report Preparation
+| Measure | Home A | Home B | Home C |
+|---|---:|---:|---:|
+| Median reply accuracy | 42.9% | 71.4% | 80% |
+| Median serious response time | 2.00 s | 3.30 s | 2.75 s |
+| Total false alarms | 42 | 25 | 20 |
+| Total unmet needs | 24 | 13 | 29 |
+| Median perceived interruption | 4 | 3 | 2 |
 
-Patrick prepared the final project report, documenting:
+Home A produced the fastest responses but the lowest reply accuracy.
 
-- Project objectives and research foundations.
-- Prototype design and implementation.
-- Formative and summative evaluation methodology.
-- Quantitative and qualitative results.
+Home B produced the fewest unmet needs within the simulated environment.
+
+Home C achieved the highest reply accuracy and lowest perceived interruption.
+
+The overall mean SUS score was 56.85. Twenty-two of 23 participants preferred either Home B or Home C for themselves.
+
+### Individual Contributions
+
+| Member | Contribution and Final-Phase Responsibilities |
+|---|---|
+| Zeyad | Prepared and refined the final presentation, graphs, speaker notes and HCI theory connections; coordinated deliverables and reviewed the final report |
+| Yousef | Continued research and assigned analysis support responsibilities; a separate individual analysis file was not supplied |
+| Victor | Assigned data analysis support and visualization responsibilities |
+| Maria | Assigned data consolidation, validation and technical support responsibilities |
+| Patrick | Completed documentation of SUS scores, condition comparisons, interview findings and statistical results; authored the final report and updated the evaluation wiki |
+
+### Final Report
+
+The final report documents:
+
+- Research objectives and background.
+- User requirements.
+- Design and implementation.
+- Formative and summative evaluation methods.
+- Quantitative and qualitative findings.
 - Connections to HCI theory.
-- Limitations and future improvements.
-- Individual team contributions.
+- Evaluation limitations.
+- Future improvements.
+- Academic references.
+- Individual contributions.
 
-The report was subsequently reviewed and shortened to satisfy the submission formatting requirements.
+The original report was reviewed and revised into a nine-page document using A4 paper size and an 11-point body font.
 
-The final version contains nine A4 pages using an 11-point body font.
+### Challenges and Limitations
 
-### Recorded Demonstration
+- Unequal condition orders.
+- Recruitment below the original target.
+- SUS administered once after Home C.
+- Home C combines monitoring and notification preferences.
+- Unverified provenance of some supplementary interview summaries.
+- Simulated outcomes rather than real-world clinical effectiveness.
 
-The recorded demonstration was completed to accompany the final project submission.
+---
 
-## Final Project Review — 21 December 2026
+## Final Project Closeout — 21 December 2026
 
-The final project preparation focused on:
+### Work Completed
 
-- Reviewing the final report against submission instructions.
-- Updating the main and secondary README files.
-- Updating evaluation and final report documentation.
-- Reviewing closed and outstanding GitHub issues.
-- Updating the project plan and individual contribution records.
-- Aligning the Wiki with the completed project.
-- Preparing the final GitHub release and submission archive.
+- Reviewed the final report against submission instructions.
+- Confirmed the completed report satisfies the page count, paper size and body font requirements.
+- Confirmed the recorded demonstration is within the required duration.
+- Updated the main README with installation, execution and analysis reproduction instructions.
+- Updated the secondary simulation README.
+- Updated the User Evaluation and Final Report wiki pages.
+- Updated the remaining project documentation.
+- Reviewed GitHub issues and closed completed tasks.
+- Prepared for the final source code release and submission archive.
 
-The implementation, evaluation, presentation, recorded demonstration and final report are completed.
+### Project Management and Quality Control
 
-Final release creation, submission packaging and the official Moodle submission remain the outstanding administrative tasks.
+Zeyad coordinated the final documentation review, issue reconciliation, submission requirements and preparation of the final release.
 
-## Original Milestones and Final Status
+The final review distinguished the original recruitment and scheduling targets from the actual completed evaluation.
 
-| Original Target Date | Milestone | Status |
-|---|---|---|
-| 17 November | Second presentation | Completed |
-| 1 December | Third presentation | Completed |
-| 7 December | Questionnaire confirmation and prototype freeze | Completed |
-| 9 December | Final participant testing | Completed |
-| 10 December | Data consolidation | Completed |
-| 12 December | Initial analysis and visualizations | Completed |
-| 14 December | Final presentation preparation | Completed |
-| 15 December | Final presentation | Completed |
-| 17 December | Internal project completion | Core deliverables completed |
-| 18 December | Original official submission deadline | Subject to Moodle confirmation |
+### Final Checklist
 
-The dates represent original targets and are not evidence that every task was completed on its originally scheduled date.
+- [x] Core prototype implemented.
+- [x] Preliminary evaluation completed.
+- [x] Final participant evaluation completed.
+- [x] Evaluation data consolidated and analysed.
+- [x] Quantitative and qualitative findings documented.
+- [x] Final presentation completed.
+- [x] Final report completed.
+- [x] Recorded demonstration completed.
+- [x] GitHub README documentation updated.
+- [x] Final Wiki documentation updated.
+- [x] Completed GitHub issues closed.
+- [ ] Final GitHub release created.
+- [ ] Final source code and evaluation files packaged.
+- [ ] Final ZIP submitted on Moodle.
+- [ ] Final submission issue #19 closed.
 
-## Related Documentation
+The official submission remains the final outstanding administrative step.
 
+## Supporting Evidence
+
+- [Live Prototype](https://zeyadzido1-alt.github.io/HCI_GP_AB1/)
+- [GitHub Repository](https://github.com/zeyadzido1-alt/HCI_GP_AB1)
+- [GitHub Issues](https://github.com/zeyadzido1-alt/HCI_GP_AB1/issues)
+- [Project Board](https://github.com/users/zeyadzido1-alt/projects/1)
 - [[Project Plan]]
-- [[Weekly Progress Logs]]
 - [[Team Roles and Contributions]]
 - [[Research and Requirements]]
 - [[Design and Prototyping]]
 - [[User Evaluation]]
 - [[Final Report]]
+- [[Meeting Notes and Decisions]]
