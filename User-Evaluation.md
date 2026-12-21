@@ -1,109 +1,69 @@
 
-# User Evaluation 
+# User Evaluation
 
 **Evaluation Lead:** Patrick  
-**Last updated:** 7 December 2026  
-**Status:** Pilot evaluation completed; final evaluation in preparation.
+**Last updated:** 21 December 2026  
+**Status:** Final evaluation, data validation and analysis completed.
 
-## Original Evaluation Plan
+## 1. Evaluation Objectives
 
-Sections 1–4 document the original evaluation methodology proposed during the initial development phase. They have been retained as a record of the project's development.
+Quiet Care investigates how smart-home monitoring and notification design affect the resident's experience, response behaviour, trust, privacy and perceived intrusiveness.
 
-The updated methodology and evaluation results are provided in the subsequent sections.
+The evaluation addresses three research questions:
 
+- How do different notification designs affect response accuracy and response time?
+- How do monitoring systems affect interruption, perceived intrusiveness and trust?
+- How do participants balance privacy, autonomy and simulated safety when configuring their own monitoring devices?
 
-## 1. Study Setup
+The original project focused on carers. Following lecturer feedback, the evaluation was redesigned around the resident's perspective.
 
-We will run a within-subject test with 5 to 10 participants (mainly classmates/friends, plus older relatives if we can get them). Everyone will test all three versions of the prototype in a shuffled order so that getting used to the interface doesn't skew the results:
+## 2. Experimental Conditions
 
-- **Condition A (Standard Alarms):** Loud/bright pop-ups whenever something looks off.
-- **Condition B (Calm Cues):** Gentle screen colour shifts, soft audio, and an "I'm fine" button before escalating to the carer.
-- **Condition C (Our Custom Design):** ##Choose-Your-Coverage 
-Before the session, the participant switches devices on one by one.
-Each device adds intrusiveness points, and a meter shows the running total:
+The study follows a within-subject design in which participants experience three monitoring conditions.
 
-| Device | Points |
-|---|---|
-| Motion sensor (per room) | +1 |
-| Smart speaker (per room) | +1 |
-| Pill dispenser reminders | +2 |
-| Auto stove shut-off | +2 |
-| Camera with AI tracking (per room) | +3 |
-| Bedroom camera (optional) | +4 |
+| Condition | Alert Design | Monitoring Coverage |
+|---|---|---|
+| Home A — Standard | Loud, full-screen red alarms | Full monitoring |
+| Home B — Calm | Gentle sounds and short messages | Full monitoring |
+| Home C — Custom | Participant-selected gentle or loud alerts | Participant-selected devices |
 
-There is never a camera in the bathroom.
+Homes A and B primarily compare notification design. Home C additionally investigates autonomy, monitoring preferences and the privacy–safety trade-off.
 
-More devices mean better detection but a higher intrusiveness score,
-so the privacy vs. safety trade-off is visible as the participant builds
-the setup. The final score is logged for each participant.
+## 3. Custom Monitoring Configuration
 
-Alerts go to different people depending on severity:
-- Low → caretaker (check-in, e.g. slept too long)
-- Medium → caretaker + family (e.g. in the bathroom too long)
-- High → emergency services, with caretaker + family informed (e.g. fall)
+Before entering Home C, participants select their preferred monitoring devices. Each device contributes to an intrusiveness score.
 
-Main HCI question: was the notification clear enough for the caretaker to
-respond in time?.
+| Device | Intrusiveness Points |
+|---|---:|
+| Motion sensor, per room | 1 |
+| Smart speaker, per room | 1 |
+| Door sensor | 1 |
+| Medication reminders | 2 |
+| Automatic oven shut-off | 2 |
+| Camera, per eligible room | 3 |
+| Bedroom camera | 4 |
 
-Before starting, each person gets a 1-minute practice run to learn the layout.
+The maximum intrusiveness score is 28. Bathroom cameras are not available.
 
-## 2. What We Are Measuring (Metrics)
+The configuration makes the relationship between privacy and monitoring coverage visible to participants.
 
-- **Response Accuracy:** Did the participant notice the cue and handle it properly? We will also count missed emergencies and false alarms.
-  - Target: 100% of falls escalated to the carer within 2 minutes; max 1 false alarm per simulated week.
-- **Response Time:** How many seconds it takes from when a cue appears on screen to when the user clicks "I'm fine" (or acknowledges the alert).
-  - Target: Under 30 seconds for routine check-ins.
-- **Intrusiveness & Trust:** After each condition, participants rate how annoying/invasive it felt and whether they trust it on a 1–5 scale.
-- **Overall Usability:** At the end of the session, participants fill out the standard 10-question System Usability Scale (SUS), followed by a quick 2-minute chat about what felt natural or confusing.
-  - Target: SUS score above 50.
+## 4. Evaluation Methods and Design Stages
 
-## 3. Data the Simulation Needs to Log
+| Test | Method | Measurements | Design Stage and HCI Connection |
+|---|---|---|---|
+| T1 — Pilot | Early prototype user testing, questionnaires and interviews | Initial usability, interruption, logging reliability and response behaviour | Formative evaluation and iterative design |
+| T2 — Final comparison | Within-subject comparison of Homes A, B and C | Response accuracy, response time, false alarms, unmet needs and simulated outcomes | Summative evaluation, alarm fatigue and attention |
+| T3 — Questionnaires | Post-condition ratings, SUS and final preference questions | Interruption, trust, clarity, intrusiveness, usability and preferences | Usability measurement and trust in automation |
+| T4 — Interviews | Five structured post-game questions | Privacy choices, confusion, notification overload and alert dismissals | Qualitative evaluation, user needs and mental models |
 
-To avoid timing things manually with a stopwatch, the prototype should automatically save a CSV file per test session with these columns:
+Before prototype development, the team also conducted desk research, reviewed existing monitoring systems and identified household risks to establish user requirements.
 
-- `participant_id` (anonymised, e.g., P01, P02 — no real names)
-- `condition` (A, B, or C)
-- `event_type` (e.g., normal_movement, late_wakeup, cooker_on, fall)
-- `cue_shown_time` (timestamp when the cue starts)
-- `user_action_time` (timestamp when the user clicks a button)
-- `escalated_time` (timestamp if/when the alert goes to the carer screen)
-- `outcome` (resolved, escalated, missed, or false_alarm)
+## 5. Preliminary Evaluation — Pilot Study
 
-## 4. Simple Test Scenario (Prototype v1)
-
-For our first pilot test, we will run a 3-minute scripted day with four steps:
-
-1. **0:00 – 0:45 (Normal routine):** Resident walks from the bedroom to the kitchen. System should stay quiet.
-2. **0:45 – 1:30 (Late wake-up / staying in one room too long):** Triggers a gentle ambient cue. Tests if the user notices it and clicks "I'm fine".
-3. **1:30 – 2:15 (Cooker left on):** Resident leaves the kitchen with the stove still on. Tests whether the cue escalates properly if ignored.
-4. **2:15 – 3:00 (Fall):** Resident falls in the living room. Tests fast escalation to the carer view.
-
----
-
----
-
-# Updated Evaluation Methodology — December 2026
-
-The following methodology supersedes the original evaluation plan above and reflects the current prototype.
-
-## 5. Study Design
-
-The evaluation follows a within-subject design in which each participant experiences all three experimental conditions:
-
-- Home A — Standard alarms.
-- Home B — Calm notifications.
-- Home C — Customizable monitoring.
-
-Participants control the resident rather than acting as carers. They complete household tasks, experience incidents and respond to monitoring alerts.
-
-Home A and Home B primarily compare notification design, while Home C additionally investigates monitoring preferences and user autonomy.
-
-## 6. Preliminary Evaluation
-
-The pilot evaluation involved:
+The preliminary evaluation involved:
 
 - Six participants.
-- 18 simulated days across all three conditions.
+- 18 simulated days.
 - 126 incident records.
 - Automatic interaction logs.
 - Questionnaires, including SUS.
@@ -112,11 +72,11 @@ The pilot evaluation involved:
 ### Quantitative Results
 
 | Metric | Home A | Home B | Home C |
-|---|---|---|---|
+|---|---:|---:|---:|
 | Mean SUS score | 62.9 | 89.6 | 79.2 |
 | Median noticing rate | 0% | 25% | 100% |
 | Median severity matching | 58.3% | 50% | 58.3% |
-| Median serious response time | 2.75s | 4.13s | 4.00s |
+| Median serious response time | 2.75 s | 4.13 s | 4.00 s |
 | Median perceived interruption | 4.5 | 2.5 | 2.5 |
 | Median feeling watched | 4 | 3 | 2 |
 | Median trust | 4 | 4 | 4 |
@@ -124,29 +84,46 @@ The pilot evaluation involved:
 
 Subjective ratings use a 1–5 scale. Noticing refers to forgotten tasks rather than all household incidents.
 
-Home C had five eligible participants for noticing and serious response time. A median noticing rate of 0% does not mean that no incidents were noticed.
+Home C had five eligible participants for noticing and serious response time. These are preliminary results from the earlier prototype and should not be combined with the final evaluation dataset.
 
 ### Qualitative Findings
 
 - All six participants described the red alarms negatively.
 - Three participants reported dismissing red alerts.
 - Four participants preferred Home C for themselves, while two preferred Home B.
-- Some participants wanted earlier reminders for medication or door-related events.
+- Some participants requested earlier medication or door-related reminders.
 
-### Preliminary Conclusions
+### Design Improvements Following the Pilot
 
-Calmer notifications received higher usability ratings and were perceived as less disruptive. However, response accuracy and response times did not consistently improve.
+The preliminary evaluation and lecturer feedback informed:
 
-The pilot involved a small sample and was not fully counterbalanced. Home C also changes monitoring coverage, meaning differences cannot be attributed solely to notification design.
+- Clearer consequences for inappropriate responses.
+- Rule-based medication and inactivity events.
+- Improved simulation and monitoring functionality.
+- Standardized questionnaires and interview questions.
+- Improvements to the testing and data collection protocol.
 
-These results were presented on 1 December and will be investigated further during the final evaluation.
+The pilot findings were presented on 1 December 2026.
 
-## 7. Final Participant Evaluation
+## 6. Final Participant Evaluation
 
-**Testing period:** 7–9 December 2026  
-**Target:** 30–35 participants
+### Participants
 
-Each group member is responsible for testing seven participants.
+The original recruitment target was 35 participants, with each team member responsible for testing seven people.
+
+The final dataset contained:
+
+- 24 identifiable participant sessions.
+- 23 complete sessions covering all three homes.
+- 69 simulated days.
+- 551 incident records.
+- 10,732 recorded interaction events.
+
+Participants were recruited among students and friends who role-played an older resident.
+
+Session PC4 contained only Homes B and C and was excluded from the main repeated-measures quantitative comparisons. Internal development exports and superseded incomplete exports were also excluded.
+
+### Original Participant Allocation
 
 | Researcher | Participant IDs |
 |---|---|
@@ -156,168 +133,270 @@ Each group member is responsible for testing seven participants.
 | Victor | PD1–PD7 |
 | Yousef | PE1–PE7 |
 
-### Condition Order
+These identifiers represent the original recruitment allocation, rather than the final number of complete and retained sessions.
 
-The six possible condition orders are allocated across participants to reduce learning and order effects.
+### Actual Condition Orders
 
-The planned allocation for 35 participants is:
+The six possible condition orders were used to reduce learning and order effects.
 
-| Order | Participants |
-|---|---|
+| Order | Complete Participants |
+|---|---:|
 | ABC | 6 |
-| ACB | 6 |
 | BAC | 6 |
-| BCA | 6 |
-| CAB | 6 |
-| CBA | 5 |
+| ACB | 3 |
+| CAB | 3 |
+| BCA | 3 |
+| CBA | 2 |
+| Total | 23 |
 
-Researchers must follow the assigned orders in the standardized participant testing protocol.
+Home C appeared last for 12 participants. The unequal distribution is acknowledged as an evaluation limitation.
 
-### Testing Procedure
+## 7. Testing Procedure
+
+The standardized testing protocol consisted of:
 
 1. Confirm the approved prototype version.
-2. Assign the participant ID and condition order.
-3. Obtain consent and complete the initial questionnaire.
-4. Explain the controls using the standardized instructions.
-5. Allow the participant to complete all three conditions independently.
+2. Assign the anonymised participant ID and condition order.
+3. Obtain informed consent and complete the initial questionnaire.
+4. Explain the controls using standardized instructions.
+5. Allow the participant to complete all three homes independently.
 6. Collect the required in-game questionnaire responses.
-7. Conduct the post-game interview.
+7. Conduct the five-question post-game interview.
 8. Verify that the results have been saved and submitted.
 
-Researchers should avoid influencing participant responses and document any assistance or technical problems.
+Researchers were instructed to avoid influencing participant responses and to document assistance and technical difficulties.
 
 ## 8. Post-Game Interview Questions
 
-The following five questions are asked after participants complete the entire simulation:
+The following five questions were used:
 
 1. Was there a moment when the house felt like too much? What was happening?
 2. Was there a moment when you wished the house had told you sooner, or more clearly?
 3. Why did you switch on the devices you chose and leave others off?
 4. Was anything confusing about the alerts or the reply keys?
-5. Did you ever press 'I'm fine' just to make a message go away? In which home, and why?
+5. Did you ever press “I'm fine” just to make a message go away? In which home, and why?
 
-Responses should be recorded accurately without suggesting answers or changing their original meaning.
+Responses were recorded using anonymised participant identifiers.
 
 ## 9. Data Collection and Management
 
 The simulation generates four CSV files per participant:
 
-- `PA1_events.csv`
-- `PA1_incidents.csv`
-- `PA1_ratings.csv`
-- `PA1_days.csv`
+- `events.csv` — gameplay actions, interactions and timestamps.
+- `incidents.csv` — simulated incidents, alerts, responses and outcomes.
+- `ratings.csv` — questionnaire responses and usability measures.
+- `days.csv` — daily gameplay performance and simulated outcomes.
 
-Interview responses are recorded separately using the same participant ID, for example `PA1_interview.txt`.
+Interview responses were collected separately.
 
-Results are uploaded to the team's Google Drive, with local backups retained where necessary.
+Evaluation data was consolidated and examined for completeness before the final analysis. Pilot data, incomplete development exports and final evaluation records were distinguished during data preparation.
 
-Maria is responsible for collecting, organizing and validating the data before handing it over to Yousef and Victor for analysis.
-
-Pilot and final evaluation datasets will remain separate.
+Maria led data consolidation and technical support. Patrick led evaluation and final report preparation, supported by the team's wider analysis and documentation work.
 
 ## 10. Consent and Data Privacy
 
-- Participation must be voluntary and based on informed consent.
-- Participants may withdraw from the study.
-- Participant IDs must be used instead of real names.
-- Raw participant data must be stored securely.
-- Identifiable participant information must not be published on GitHub.
+The evaluation protocol required:
 
-## 11. Final Evaluation Status
+- Voluntary participation and informed consent.
+- The right to withdraw.
+- Anonymised participant identifiers.
+- Secure storage of participant data.
+- No publication of identifiable participant information on GitHub.
+
+Anonymised research records and supporting analysis documents are to be included in the final coursework submission.
+
+## 11. Final Quantitative Results
+
+The final analysis was conducted on 23 complete sessions.
+
+### 11.1 Behaviour and Subjective Ratings
+
+Values below represent participant-level medians.
+
+| Measure | Home A | Home B | Home C | Friedman p | A vs B p | B vs C p |
+|---|---:|---:|---:|---:|---:|---:|
+| Forgotten tasks handled (%) | 0 | 100 | 100 | .002 | .006 | .076 |
+| Reply matched situation (%) | 42.9 | 71.4 | 80 | <.001 | .009 | .45 |
+| Serious response time (s) | 2.00 | 3.30 | 2.75 | <.001 | <.001 | .52 |
+| Alerts per day | 7 | 7 | 5 | <.001 | .60 | <.001 |
+| False alarms per day | 2 | 1 | 1 | .015 | .006 | .36 |
+| Unmet needs per day | 1 | 0 | 1 | .065 | .12 | .060 |
+| Felt interrupted | 4 | 3 | 2 | .002 | .007 | .51 |
+| Felt watched | 4 | 3 | 2 | .079 | .026 | .41 |
+| Trust | 3 | 3 | 3 | .47 | .14 | .37 |
+| Alerts were clear | 4 | 3 | 4 | .67 | .38 | .66 |
+
+Subjective ratings use a 1–5 scale. Sample sizes vary where participants did not encounter eligible scored incidents.
+
+Friedman tests were used for three-condition comparisons and Wilcoxon signed-rank tests for paired comparisons. The p-values are exploratory because multiple comparisons were not corrected.
+
+### 11.2 Simulated Safety Outcomes
+
+| Measure | Home A | Home B | Home C |
+|---|---:|---:|---:|
+| False alarms | 42 | 25 | 20 |
+| Incorrect “I'm fine” responses while hurt | 21 | 13 | 6 |
+| Unmet needs | 24 | 13 | 29 |
+| Simulated hospital visits | 13 | 7 | 12 |
+| Simulated deaths | 0 | 0 | 2 |
+
+Home A produced the fastest responses but the lowest reply accuracy. Home B had the fewest unmet needs and hospital visits within the simulation. Home C achieved the highest reply accuracy and lowest perceived interruption.
+
+An additional simulated death occurred in the incomplete PC4 session and is excluded from the main comparison.
+
+### 11.3 System Usability Scale (SUS)
+
+| Measure | Result |
+|---|---:|
+| Mean SUS | 56.85 |
+| Median SUS | 60 |
+| Standard deviation | 19.54 |
+| Range | 15–90 |
+| Participants scoring above 50 | 15 of 23 |
+| Participants scoring 68 or above | 6 of 23 |
+
+The overall mean exceeded the project's target of 50 but remained below the commonly used benchmark of 68.
+
+SUS was administered once per participant in the final study and therefore cannot be used to compare usability scores independently across the three homes.
+
+### 11.4 Home C Monitoring Preferences
+
+- Median intrusiveness score: 14 out of 28.
+- Intrusiveness range: 0–28.
+- Seventeen participants selected gentle alerts.
+- Six participants selected loud alerts.
+- Medication reminders and automatic oven shut-off were each selected by 20 participants.
+- Seventeen participants selected at least one camera.
+- Four participants selected a bedroom camera.
+- Two participants selected no monitoring devices.
+
+Reduced monitoring was associated with more unmet needs (Spearman rho = −0.58, p = .004).
+
+No statistically significant association was established between intrusiveness and trust or between intrusiveness and feeling watched.
+
+### 11.5 Final Participant Preferences
+
+| Question | Home A | Home B | Home C |
+|---|---:|---:|---:|
+| Home you would live in yourself | 1 | 12 | 10 |
+| Home for an older relative | 6 | 5 | 12 |
+| Most intrusive home | 15 | 2 | 6 |
+| Best at communicating what matters | 3 | 8 | 12 |
+
+Twenty-two of the 23 participants preferred Home B or Home C for themselves.
+
+## 12. Final Qualitative Results
+
+The qualitative evaluation retained 23 interview records.
+
+| Source | Records | Treatment |
+|---|---:|---|
+| Direct participant answers | 7 | Primary qualitative evidence |
+| Facilitator-written summaries | 16 | Supplementary observations |
+| Crossed-out records | 4 | Excluded |
+
+The provenance of the supplementary third-person summaries could not be independently verified. They were therefore not treated as verbatim participant testimony.
+
+### Main Interview Findings
+
+| Theme | Direct Participant Findings |
+|---|---|
+| Notification overload | Five of seven named Home A; three also identified Home B |
+| Medication timing | Four of seven raised insufficient medication response time |
+| Privacy | Six of seven selected devices to protect privacy |
+| Alert dismissals | Five of seven confirmed pressing “I'm fine” to clear an alert |
+
+Supplementary observations also identified potential confusion around reply keys and difficulties understanding the consequences of limited monitoring coverage.
+
+The qualitative findings complement the quantitative results, particularly regarding alarm fatigue, competing attention and privacy preferences.
+
+## 13. Evaluation Against Project Targets
+
+| Target | Final Outcome |
+|---|---|
+| Mean SUS above 50 | Met: 56.85 |
+| Routine check-in responses below 30 seconds | Met for recorded responses; unanswered events excluded |
+| Low false-alarm frequency | Median of two per day in A and one per day in B and C |
+| Falls consistently result in help | Not established; missed and unmet incidents occurred |
+
+The results indicate that the prototype achieved some evaluation targets but requires further improvement.
+
+## 14. Connections to HCI Theory
+
+### Alarm Fatigue
+
+Home A produced faster but less accurate responses, alongside frequent inappropriate dismissals. This supports the importance of limiting unnecessary notifications and considering the cost of repeated interruptions.
+
+### Calm Technology and Attention
+
+Home B reduced perceived interruption while achieving favourable simulated safety outcomes. This illustrates how less disruptive notification design can support everyday activities.
+
+### Privacy and User Autonomy
+
+Home C allowed participants to choose their monitoring devices. Privacy was a prominent motivation, although reduced coverage was associated with more unmet needs.
+
+### Mental Models and Visibility of System Status
+
+Potential confusion around reply controls and monitoring coverage suggests a need for clearer system feedback and better communication of device capabilities.
+
+### Trust in Automation
+
+Trust ratings remained similar across conditions, indicating that a short evaluation may be insufficient for users to calibrate trust to system reliability.
+
+## 15. Limitations
+
+- Participants were primarily young adults role-playing an older resident rather than representative older adults.
+- The final sample contained 23 complete sessions rather than the planned 35.
+- Condition orders were not fully balanced.
+- SUS was administered once in the final evaluation.
+- Home C changes both monitoring coverage and alert design.
+- Statistical tests were exploratory and not corrected for multiple comparisons.
+- Simulated emergencies do not establish real-world clinical effectiveness.
+- Only seven direct interview responses were available as primary qualitative evidence.
+- Supplementary interview summaries had uncertain provenance.
+- The qualitative analysis used a single coder.
+
+## 16. Future Design Improvements
+
+The evaluation identified the following proposed improvements:
+
+- Severity-sensitive notifications.
+- An always-available independent help action.
+- Clear warnings about gaps in monitoring coverage.
+- Longer response windows for medication tasks.
+- Reduced unnecessary notifications during normal activities.
+- More balanced experimental condition orders.
+- Separate experimental comparisons of alert design and monitoring coverage.
+- Further validation with representative older adults and carers.
+
+These improvements are recommendations rather than functionality evaluated in the final study.
+
+## 17. Final Evaluation Status
 
 - [x] Experimental conditions implemented.
 - [x] Automatic data collection implemented.
 - [x] Pilot evaluation completed.
 - [x] Standardized testing protocol prepared.
-- [x] Participant allocation and condition orders established.
+- [x] Participant allocation established.
 - [x] Final questionnaires and interview protocol confirmed.
-- [x] Prototype frozen for formal testing.
+- [x] Prototype frozen for formal evaluation.
 - [x] Final participant testing completed.
 - [x] Data consolidated and validated.
 - [x] Quantitative and qualitative analysis completed.
 - [x] Final findings and limitations documented.
+- [x] Final presentation completed.
+- [x] Final report completed.
 
-## 12. Final Evaluation Results
+## 18. Related Documentation
 
-**Data:** 23 complete participant sessions (69 simulated days, 551 incident records). Full analyses: *Quiet Care Quantitative Analysis* and *Quiet Care Qualitative Analysis* (15 December 2026). The full write-up is on the [[Final Report]] page.
+The final results are documented in the nine-page Quiet Care Final Project Report and the quantitative and qualitative analysis documents dated 15 December 2026.
 
-**Summary.** Home C (customisable) gave the least interruption and the highest reply accuracy. Home B (calm cues) had the fewest unmet needs and hospital visits. Home A (standard alarms) produced the fastest replies to serious events, but also the most false alarms and "I'm fine" dismissals while the resident was hurt.
+- [Final Report](https://github.com/zeyadzido1-alt/HCI_GP_AB1/wiki/Final-Report)
+- [Research and Requirements](https://github.com/zeyadzido1-alt/HCI_GP_AB1/wiki/Research-and-Requirements)
+- [Design and Prototyping](https://github.com/zeyadzido1-alt/HCI_GP_AB1/wiki/Design-and-Prototyping)
+- [Team Roles and Contributions](https://github.com/zeyadzido1-alt/HCI_GP_AB1/wiki/Team-Roles-and-Contributions)
 
-### 12.1 Results by home
-
-Medians per participant. p-values are exploratory and not corrected for multiple tests (Friedman across homes; Wilcoxon for pairs).
-
-| Measure | A Standard alarms | B Calm cues | C Custom | Friedman p | A vs B p | B vs C p |
-|---|---|---|---|---|---|---|
-| Forgotten tasks handled (%) | 0 | 100 | 100 | .002 | .006 | .076 |
-| Reply matched the situation (%) | 42.9 | 71.4 | 80 | <.001 | .009 | .45 |
-| Serious-event response time (s) | 2.0 | 3.3 | 2.75 | <.001 | <.001 | .52 |
-| Felt interrupted (1–5) | 4 | 3 | 2 | .002 | .007 | .51 |
-| Felt watched (1–5) | 4 | 3 | 2 | .079 | .026 | .41 |
-| Trust (1–5) | 3 | 3 | 3 | .47 | .14 | .37 |
-| Alerts were clear (1–5) | 4 | 3 | 4 | .67 | .38 | .66 |
-| Alerts per day | 7 | 7 | 5 | <.001 | .60 | <.001 |
-| False alarms per day | 2 | 1 | 1 | .015 | .006 | .36 |
-
-| Totals (23 sessions) | A | B | C |
-|---|---|---|---|
-| False alarms | 42 | 25 | 20 |
-| "I'm fine" while hurt | 21 | 13 | 6 |
-| Needs nobody met | 24 | 13 | 29 |
-| Hospital visits | 13 | 7 | 12 |
-| Deaths | 0 | 0 | 2 |
-
-### 12.2 Usability (SUS)
-
-SUS was asked once per participant, after Home C.
-
-| Mean | Median | SD | Range | Above 50 | 68 or more |
-|---|---|---|---|---|---|
-| **56.85** | 60 | 19.54 | 15–90 | 15 of 23 | 6 of 23 |
-
-Mean SUS was 72 when Home C came first (n = 5), 66.25 when second (n = 6) and 45.83 when last (n = 12), so fatigue may lower the score.
-
-### 12.3 Home C: chosen monitoring
-
-- Median intrusiveness 14 of 28 (range 0–28); 17 chose gentle alerts, 6 loud.
-- Less monitoring was associated with more unmet needs (Spearman rho = −0.58, p = .004). No clear relation with trust or feeling watched.
-- Both deaths happened with light setups (intrusiveness 4 and 9).
-
-### 12.4 Final choices
-
-| Question | A | B | C |
-|---|---|---|---|
-| Would live in it yourself | 1 | 12 | 10 |
-| For an older relative | 6 | 5 | 12 |
-| Most intrusive | 15 | 2 | 6 |
-| Best at communicating what matters | 3 | 8 | 12 |
-
-### 12.5 Interview findings
-
-Seven direct participant answers are the primary evidence; 16 third-person facilitator summaries are supplementary, because their provenance could not be confirmed.
-
-- **Too much:** Home A was named by 5 of 7 direct respondents (loud, frequent alerts); 3 also named B because of frequency, so frequency and volume are separate problems.
-- **Timing:** 4 of 7 raised medication timing; an on-time alert is not enough if the user cannot act in time.
-- **Device choice:** 6 of 7 chose devices to protect privacy, especially by leaving cameras off.
-- **Dismissals:** 5 of 7 pressed "I'm fine" to clear alerts, which supports alarm fatigue as an explanation.
-- **Supplementary notes** describe pressing reply keys when no prompt was shown.
-
-### 12.6 Against the targets
-
-| Target | Result |
-|---|---|
-| SUS above 50 | Met on average (56.85) |
-| Routine check-ins answered in under 30 s | Met for recorded responses (maximum 15 s); unanswered events excluded |
-| At most 1 false alarm per day | Not met in A (median 2); met in B and C (median 1) |
-| All falls lead to help | Not established: one missed in A; one with no cue and five unmet in C |
-
-**Limitations:** young adults role-playing older adults, simulated emergencies, small and unequal condition orders, many uncorrected tests, self-selected Home C devices, SUS only after C, and unverified provenance for some debrief notes.
-
-**Design implications (proposals, not tested):** severity-sensitive alerts, an always-visible independent way to get help, warnings for coverage gaps in the Home C setup, more time for medication tasks, and fewer alerts for normal resting or night-time movement; validate with representative older adults.
-
----
-
-## Related GitHub Tasks
+## 19. Related GitHub Tasks
 
 - [Issue #6 — Evaluation standards review](https://github.com/zeyadzido1-alt/HCI_GP_AB1/issues/6)
 - [Issue #10 — Prepare user testing protocol](https://github.com/zeyadzido1-alt/HCI_GP_AB1/issues/10)
@@ -325,3 +404,4 @@ Seven direct participant answers are the primary evidence; 16 third-person facil
 - [Issue #14 — Conduct final participant evaluation](https://github.com/zeyadzido1-alt/HCI_GP_AB1/issues/14)
 - [Issue #15 — Consolidate and validate participant data](https://github.com/zeyadzido1-alt/HCI_GP_AB1/issues/15)
 - [Issue #16 — Data analysis and visualization](https://github.com/zeyadzido1-alt/HCI_GP_AB1/issues/16)
+
